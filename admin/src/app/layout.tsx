@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Outfit, Playfair_Display } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -34,6 +35,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col bg-[#F9FAFB] text-[#111827]">
         {children}
+        <Analytics />
       </body>
     </html>
   );
