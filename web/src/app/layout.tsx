@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Newsreader, Be_Vietnam_Pro, Dancing_Script, DM_Mono, Pinyon_Script, Great_Vibes } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CustomCursor from "@/components/ui/CustomCursor";
@@ -144,6 +145,7 @@ export default function RootLayout({
           </CartProvider>
         </div>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
