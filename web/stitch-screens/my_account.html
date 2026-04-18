@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800;900&amp;family=Dancing+Script:wght@400;500;600;700&amp;family=DM+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#8d5b6e",
+                        "background": "#fff8f8",
+                        "error": "#ba1a1a",
+                        "tertiary": "#724455",
+                        "surface-variant": "#e7e1e1",
+                        "on-primary-fixed": "#410000",
+                        "surface-bright": "#fff8f8",
+                        "on-tertiary-fixed-variant": "#65394b",
+                        "inverse-primary": "#ffb4a9",
+                        "inverse-on-surface": "#f6efef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#ffe5e1",
+                        "primary-fixed": "#ffdad5",
+                        "outline": "#8d706c",
+                        "on-secondary-container": "#715300",
+                        "surface-dim": "#dfd8d9",
+                        "tertiary-fixed-dim": "#f2b6cb",
+                        "outline-variant": "#e1bfb9",
+                        "error-container": "#ffdad6",
+                        "surface": "#fff8f8",
+                        "secondary-fixed-dim": "#f6be39",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f3ecec",
+                        "secondary-container": "#ffc641",
+                        "on-tertiary-fixed": "#330f1f",
+                        "primary-container": "#c0392b",
+                        "secondary-fixed": "#ffdfa0",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1d1b1b",
+                        "surface-tint": "#b02d21",
+                        "on-tertiary-container": "#ffe4eb",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#795900",
+                        "on-surface": "#1d1b1b",
+                        "on-primary-fixed-variant": "#8e130c",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f9f2f2",
+                        "on-surface-variant": "#59413d",
+                        "on-secondary-fixed": "#261a00",
+                        "primary": "#9e2016",
+                        "tertiary-fixed": "#ffd9e4",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "surface-container-highest": "#e7e1e1",
+                        "surface-container-high": "#ede7e7",
+                        "inverse-surface": "#333030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Be Vietnam Pro"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(142, 19, 12, 0.06);
+        }
+        .gold-shimmer:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 100%);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<nav class="fixed top-0 w-full z-50 bg-[#fff8f8] dark:bg-stone-950 flex justify-between items-center px-8 py-6 max-w-full">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-serif text-[#9e2016] dark:text-red-400 tracking-tighter">Velvet &amp; Gilt</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Newsreader'] italic tracking-wide text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Hampers</a>
+<a class="font-['Newsreader'] italic tracking-wide text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Occasions</a>
+<a class="font-['Newsreader'] italic tracking-wide text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Curated</a>
+<a class="font-['Newsreader'] italic tracking-wide text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Journal</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#9e2016] cursor-pointer scale-95 duration-200 ease-in-out hover:text-[#795900]" data-icon="shopping_bag">shopping_bag</span>
+<span class="material-symbols-outlined text-[#795900] dark:text-amber-500 border-b-2 border-[#795900] pb-1 cursor-pointer scale-95 duration-200 ease-in-out" data-icon="person">person</span>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<header class="mb-16 relative">
+<span class="font-['Dancing_Script'] text-secondary text-2xl absolute -top-6 left-1">Welcome back,</span>
+<h1 class="font-headline text-5xl md:text-6xl text-primary font-light italic tracking-tight">Julianne Thorne</h1>
+<p class="font-body text-on-surface-variant mt-4 max-w-xl">Curating your moments of elegance. Manage your bespoke selections, upcoming deliveries, and member privileges from your private sanctuary.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<aside class="lg:col-span-3 space-y-2">
+<nav class="flex flex-col space-y-1">
+<a class="group flex items-center gap-3 px-4 py-3 bg-surface-container-low rounded-lg text-secondary font-medium transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="package_2" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<span class="font-label">My Orders</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined text-secondary" data-icon="inventory_2">inventory_2</span>
+<span class="font-label">Saved Hampers</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined text-secondary" data-icon="favorite">favorite</span>
+<span class="font-label">Wishlist</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined text-secondary" data-icon="stars">stars</span>
+<span class="font-label">Loyalty Points</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+<span class="font-label">Addresses</span>
+</a>
+<a class="group flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined text-secondary" data-icon="lock">lock</span>
+<span class="font-label">Password</span>
+</a>
+</nav>
+<div class="mt-12 p-6 bg-tertiary-fixed rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline text-lg text-on-tertiary-fixed leading-tight mb-2 italic">The Gilt Circle</h4>
+<p class="font-body text-xs text-on-tertiary-fixed-variant mb-4">You are 250 points away from Gold Tier benefits.</p>
+<div class="h-1 w-full bg-on-tertiary-fixed/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-3/4 rounded-full"></div>
+</div>
+</div>
+</div>
+</aside>
+<section class="lg:col-span-9 space-y-12">
+<div class="space-y-6">
+<div class="flex justify-between items-end">
+<h2 class="font-headline text-3xl text-primary italic">Recent Order</h2>
+<a class="text-sm font-label text-on-surface-variant underline decoration-outline-variant hover:text-primary transition-colors" href="#">View History</a>
+</div>
+<div class="bg-surface-container-lowest rounded-xl editorial-shadow overflow-hidden group">
+<div class="flex flex-col md:flex-row">
+<div class="md:w-1/3 aspect-[4/5] relative overflow-hidden">
+<img alt="Luxury Gift Hamper" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a premium wicker gift hamper filled with artisan chocolates, fine wine, and silk ribbons in a warm sunlit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0bfVOCqOx4BdrJi-8N6ZO6kVEuX33hDeaVPrDPjGkjLylfWgs-7o_5WxUzDDB7X12cttnh3f-92BSQ9zegYTzUA6s8mo5VMaHJ1aybY76eBPuH1uFdsMJ5dd6Jf6bak7LWglnBPyvQ7RlsMEnlJBLworg-YWXwVFUMS4H8DJYyX2bDXy6EIK5xMgEhppdhxHhpYnT0C0O2nNTpDUzj1LuGi0OP-3fAPlsrpcOpXZEdF0OkCdI8qqR93OyS4YwMgWS80uzxgFVwa-a"/>
+<div class="absolute top-4 left-4 bg-tertiary-fixed px-3 py-1 rounded-full">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-tertiary-fixed">In Transit</span>
+</div>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="font-label text-xs text-on-surface-variant uppercase tracking-widest mb-1">Order #VG-99281</p>
+<h3 class="font-headline text-2xl text-on-surface">The Grand Celebration Trunk</h3>
+</div>
+<span class="font-['DM_Mono'] text-lg text-secondary">$345.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Contains: Vintage Champagne, Artisan Truffles, Gold-trimmed Crystal Flutes, and Seasonal Preserves.</p>
+<div class="flex items-center gap-4 mb-8">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs" data-icon="check">check</span>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs" data-icon="check">check</span>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-secondary flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-xs text-white" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-outline-variant" data-icon="door_front">door_front</span>
+</div>
+</div>
+<p class="text-xs font-label text-on-surface-variant">Estimated Delivery: <span class="text-on-surface font-semibold">Oct 24th</span></p>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="gold-shimmer flex-1 bg-secondary text-on-secondary px-6 py-3 rounded-lg font-label text-sm font-semibold transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="map">map</span>
+                                        Track Order
+                                    </button>
+<button class="flex-1 border-b border-outline-variant hover:border-primary px-6 py-3 font-label text-sm text-on-surface-variant hover:text-primary transition-all">
+                                        Order Details
+                                    </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-2xl text-primary italic">Saved Addresses</h3>
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="add_circle">add_circle</span>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-4 rounded-lg border-l-2 border-secondary">
+<p class="font-label text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-1">Primary Residence</p>
+<p class="text-sm text-on-surface">1224 Belgravia Square, Flat 4B<br/>London, SW1X 8PG<br/>United Kingdom</p>
+</div>
+<div class="bg-surface-container-lowest/50 p-4 rounded-lg">
+<p class="font-label text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-1">The Lake House</p>
+<p class="text-sm text-on-surface">76 Water's Edge Lane<br/>Windermere, LA23 1AS</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6 flex flex-col">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-2xl text-primary italic">Personal Concierge</h3>
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="flex-grow flex flex-col justify-center items-center text-center p-6 bg-surface-container-lowest rounded-lg border-2 border-dashed border-outline-variant">
+<p class="font-['Dancing_Script'] text-xl text-secondary mb-2">Need a bespoke curation?</p>
+<p class="text-xs text-on-surface-variant mb-6 px-4">Contact your dedicated gifting expert for custom orders and events.</p>
+<button class="text-xs font-label uppercase tracking-widest text-primary border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-all">Message Concierge</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-[#f9f2f2] dark:bg-stone-900 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto">
+<div class="space-y-4">
+<span class="text-xl font-serif text-[#9e2016]">Velvet &amp; Gilt</span>
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 max-w-xs leading-relaxed">Artisans of high-end gifting experiences, curated for the discerning eye.</p>
+</div>
+<div>
+<h5 class="font-label font-bold text-xs uppercase tracking-widest text-primary mb-6">Concierge</h5>
+<div class="flex flex-col gap-3">
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-all opacity-80 hover:opacity-100" href="#">Shipping &amp; Returns</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-all opacity-80 hover:opacity-100" href="#">Track Order</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-all opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+</div>
+<div>
+<h5 class="font-label font-bold text-xs uppercase tracking-widest text-primary mb-6">Our House</h5>
+<div class="flex flex-col gap-3">
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-all opacity-80 hover:opacity-100" href="#">Sustainability</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+</div>
+</div>
+<div>
+<h5 class="font-label font-bold text-xs uppercase tracking-widest text-primary mb-6">Newsletter</h5>
+<p class="font-['Be_Vietnam_Pro'] text-xs text-stone-500 mb-4">Invitations to seasonal launches.</p>
+<div class="flex gap-2">
+<input class="bg-transparent border-b border-outline-variant text-sm py-2 focus:ring-0 focus:border-secondary transition-all w-full" placeholder="Email Address" type="email"/>
+<button class="text-secondary">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline-variant/20 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-tight text-stone-600 dark:text-stone-400 opacity-80">© 2024 Velvet &amp; Gilt Concierge. All Rights Reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-stone-400 hover:text-primary transition-colors cursor-pointer" data-icon="nest_eco_leaf">nest_eco_leaf</span>
+<span class="material-symbols-outlined text-stone-400 hover:text-primary transition-colors cursor-pointer" data-icon="shield">shield</span>
+</div>
+</div>
+</footer>
+</body></html>

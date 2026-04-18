@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Be+Vietnam+Pro:wght@100;300;400;500;700&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#65394b",
+                        "surface-container-high": "#ede7e7",
+                        "inverse-on-surface": "#f6efef",
+                        "primary": "#9e2016",
+                        "surface-dim": "#dfd8d9",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "inverse-surface": "#333030",
+                        "tertiary-fixed-dim": "#f2b6cb",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1d1b1b",
+                        "on-primary-container": "#ffe5e1",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#8d5b6e",
+                        "on-tertiary-container": "#ffe4eb",
+                        "surface-container-highest": "#e7e1e1",
+                        "surface-container": "#f3ecec",
+                        "on-secondary-fixed": "#261a00",
+                        "primary-container": "#c0392b",
+                        "on-background": "#1d1b1b",
+                        "surface-variant": "#e7e1e1",
+                        "secondary-fixed": "#ffdfa0",
+                        "on-surface-variant": "#59413d",
+                        "primary-fixed": "#ffdad5",
+                        "surface-bright": "#fff8f8",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#8e130c",
+                        "on-error-container": "#93000a",
+                        "secondary": "#795900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f8",
+                        "surface-container-low": "#f9f2f2",
+                        "surface": "#fff8f8",
+                        "secondary-fixed-dim": "#f6be39",
+                        "outline": "#8d706c",
+                        "outline-variant": "#e1bfb9",
+                        "secondary-container": "#ffc641",
+                        "inverse-primary": "#ffb4a9",
+                        "surface-tint": "#b02d21",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffd9e4",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#724455",
+                        "on-secondary-container": "#715300",
+                        "on-tertiary-fixed": "#330f1f",
+                        "on-secondary-fixed-variant": "#5c4300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Be Vietnam Pro"],
+                        "accent": ["Dancing Script"],
+                        "price": ["DM Mono"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .gold-shimmer:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 100%);
+            transition: all 0.3s ease;
+        }
+        .glass-panel {
+            background: rgba(231, 225, 225, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body">
+<!-- TopAppBar -->
+<header class="bg-[#fff8f8] dark:bg-stone-950 font-serif font-light tracking-wide docked full-width top-0 border-none transition-colors duration-300">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#9e2016] dark:text-red-400">The Modern Concierge</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Our Story</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Collections</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Corporate</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-[#9e2016] dark:text-red-500 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12 lg:py-20">
+<div class="flex flex-col gap-4 mb-12">
+<span class="font-accent text-primary text-2xl">A gift for someone special</span>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface">Your Selections</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Cart Items Section -->
+<div class="lg:col-span-8 flex flex-col gap-8">
+<!-- Item 1 -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col md:flex-row gap-6 relative group transition-all duration-300">
+<div class="w-full md:w-48 h-48 overflow-hidden rounded-lg bg-surface-dim">
+<img alt="Luxury Hamper" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="Close-up of a luxurious dark wood gift hamper filled with artisan chocolates and premium wine with silk ribbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcUREqXG-FjIddoqi3fYc0M0f2EmckL7MqR6lR2uC_UkMxjshV2se8cHgl1Di-vDvdUKnVf114Iu_lpvPE2Mnzp9q5H2HPEegrRWEK1iJDXWX2HzhkQ7yhY9J_4Y4Fae-j-SOD53VTNpWoMDoDVjvv8pLKHU3mB-s3_aYgQB7TXjYY76BVoWkX8NZOB8lQwYjSERvaBgoBPQtjGpkvCsQpnocOhc3oM3-ZC6ZqZir-zIZBGiWeGKjBvmtghYTdP4BZ7Adl2YkR5e8S"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-2xl text-on-surface">The Midnight Reverie Hamper</h3>
+<span class="font-price text-lg text-primary">£145.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-2 max-w-md">Includes: Limited Edition Truffles, Vintage Cabernet, and Gold-Leaf Candle.</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded-full text-xs font-medium">Limited Edition</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center border-b border-outline-variant py-1 gap-4">
+<button class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="font-price w-8 text-center">01</span>
+<button class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-on-surface-variant hover:text-error flex items-center gap-1 text-sm transition-colors">
+<span class="material-symbols-outlined text-base" data-icon="delete">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col md:flex-row gap-6 relative group transition-all duration-300">
+<div class="w-full md:w-48 h-48 overflow-hidden rounded-lg bg-surface-dim">
+<img alt="Custom Builder Hamper" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="Exquisite personalized gift box with pastel tissue paper and small elegant artisan items nestled inside" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxhToK5Q-OGSYJ--h2FaW_Kn1XxnueocCENG9jVR-CksHmInv0ZwlN_jw-AiURw0zg1CoVSgh3nswrjbwLQr9F30JM-ixppbYEKS6P7JvvjGMGsjdavsn8PnObcwKUWn9bk6sd9s4Weve3-c1m6f6fIqidrvSTiEZzwOPV0aJ3xMAXfVtZkT2yrf1YW00HKsQn5SI3PzPDmPj7oTlhhmwKYEhhTR7ubgaUh6_nXEnij3PYAu27PNhQAi2PvNRn4S2MBnqWk7LuqzoB"/>
+</div>
+<div class="flex-grow flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-2xl text-on-surface">Curated Boutique Collection</h3>
+<span class="font-price text-lg text-primary">£85.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-2 max-w-md">Custom Selection: Hand-poured Soap, Silk Eye Mask, and Earl Grey Tea.</p>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center border-b border-outline-variant py-1 gap-4">
+<button class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="font-price w-8 text-center">01</span>
+<button class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-on-surface-variant hover:text-error flex items-center gap-1 text-sm transition-colors">
+<span class="material-symbols-outlined text-base" data-icon="delete">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Gift Message Area -->
+<div class="mt-8">
+<h4 class="font-headline text-xl mb-4">Your Gift Message</h4>
+<div class="bg-surface-container-lowest border-b border-outline-variant p-8 rounded-xl shadow-sm relative">
+<span class="font-accent text-3xl text-primary opacity-20 absolute top-4 left-4">"</span>
+<p class="font-accent text-2xl text-on-surface-variant italic leading-relaxed text-center px-6">
+                            May your day be as exquisite as this moment. Wishing you joy and endless celebration.
+                        </p>
+<div class="mt-6 flex justify-center">
+<button class="text-secondary text-sm border-b border-secondary hover:opacity-70 transition-all font-medium">Edit Note</button>
+</div>
+</div>
+</div>
+<!-- Upsell Strip -->
+<div class="mt-12">
+<h4 class="font-headline text-xl mb-6">Personal Touches</h4>
+<div class="flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+<div class="min-w-[200px] bg-surface-container p-4 rounded-lg flex items-center gap-4 group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</div>
+<div>
+<p class="text-sm font-medium">Handwritten Note</p>
+<p class="font-price text-xs text-primary">+ £5.00</p>
+</div>
+</div>
+<div class="min-w-[200px] bg-surface-container p-4 rounded-lg flex items-center gap-4 group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="card_giftcard">card_giftcard</span>
+</div>
+<div>
+<p class="text-sm font-medium">Extra Silk Ribbon</p>
+<p class="font-price text-xs text-primary">+ £3.50</p>
+</div>
+</div>
+<div class="min-w-[200px] bg-surface-container p-4 rounded-lg flex items-center gap-4 group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="nest_eco_leaf">nest_eco_leaf</span>
+</div>
+<div>
+<p class="text-sm font-medium">Eco Wrap</p>
+<p class="font-price text-xs text-primary">Free</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Sidebar -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col gap-8 shadow-sm">
+<h2 class="font-headline text-2xl border-b border-outline-variant pb-4">Order Summary</h2>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Subtotal</span>
+<span class="font-price">£230.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Shipping (Concierge Delivery)</span>
+<span class="font-price">£15.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Estimated Tax</span>
+<span class="font-price">£12.40</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<label class="text-xs uppercase tracking-widest text-on-surface-variant font-medium">Promo Code</label>
+<div class="flex gap-2">
+<input class="flex-grow bg-transparent border-b border-outline-variant py-2 focus:border-secondary outline-none transition-colors text-sm" placeholder="GIFT10" type="text"/>
+<button class="text-secondary font-medium text-sm px-4">Apply</button>
+</div>
+</div>
+<div class="border-t border-outline-variant pt-6 flex justify-between items-center">
+<span class="font-headline text-2xl">Total</span>
+<span class="font-price text-2xl text-primary">£257.40</span>
+</div>
+<button class="w-full bg-primary-container text-on-primary py-4 rounded-xl font-medium shadow-lg gold-shimmer transition-all flex items-center justify-center gap-2">
+<span>Proceed to Checkout</span>
+<span class="material-symbols-outlined text-lg" data-icon="lock">lock</span>
+</button>
+<div class="flex flex-col gap-4 pt-4">
+<div class="flex items-center gap-3 text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+<span>Secure checkout powered by LuxePay</span>
+</div>
+<div class="flex items-center gap-3 text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="local_shipping">local_shipping</span>
+<span>White-glove delivery in 2-3 business days</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f9f2f2] dark:bg-stone-900 w-full px-12 py-16 flex flex-col items-center gap-8 mt-24">
+<div class="text-lg font-serif text-[#9e2016] dark:text-red-400">The Modern Concierge</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all font-sans text-sm tracking-tight" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all font-sans text-sm tracking-tight" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all font-sans text-sm tracking-tight" href="#">Shipping &amp; Returns</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all font-sans text-sm tracking-tight" href="#">Contact Us</a>
+</div>
+<div class="text-stone-500 dark:text-stone-400 text-sm opacity-80">© 2024 The Modern Concierge. Curating Moments of Elegance.</div>
+</footer>
+</body></html>

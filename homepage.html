@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;700&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1d1b1b",
+                    "inverse-primary": "#ffb4a9",
+                    "surface-container-high": "#ede7e7",
+                    "surface-variant": "#e7e1e1",
+                    "tertiary-fixed": "#ffd9e4",
+                    "on-tertiary-container": "#ffe4eb",
+                    "on-surface": "#1d1b1b",
+                    "on-tertiary-fixed-variant": "#65394b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#410000",
+                    "outline": "#8d706c",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-surface-variant": "#59413d",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "secondary": "#795900",
+                    "secondary-fixed-dim": "#f6be39",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#330f1f",
+                    "tertiary-container": "#8d5b6e",
+                    "inverse-on-surface": "#f6efef",
+                    "surface-container": "#f3ecec",
+                    "surface-container-low": "#f9f2f2",
+                    "outline-variant": "#e1bfb9",
+                    "primary-container": "#c0392b",
+                    "secondary-container": "#ffc641",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#333030",
+                    "on-primary-container": "#ffe5e1",
+                    "primary": "#9e2016",
+                    "surface-dim": "#dfd8d9",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#715300",
+                    "tertiary": "#724455",
+                    "primary-fixed": "#ffdad5",
+                    "on-primary-fixed-variant": "#8e130c",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-secondary-fixed": "#261a00",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#b02d21",
+                    "surface-container-highest": "#e7e1e1",
+                    "surface": "#fff8f8",
+                    "surface-bright": "#fff8f8",
+                    "tertiary-fixed-dim": "#f2b6cb",
+                    "background": "#fff8f8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Be Vietnam Pro", "sans-serif"],
+                    "label": ["Be Vietnam Pro", "sans-serif"],
+                    "accent": ["Dancing Script", "cursive"],
+                    "mono": ["DM Mono", "monospace"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .gold-shimmer-hover:hover {
+        background: linear-gradient(135deg, #795900 0%, #ffc641 50%, #795900 100%);
+        background-size: 200% 200%;
+        animation: shimmer 2s infinite linear;
+      }
+      @keyframes shimmer {
+        0% { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 w-full z-50 bg-[#fff8f8]/90 dark:bg-stone-950/90 backdrop-blur-md shadow-[0_20px_40px_rgba(142,19,12,0.06)] flex justify-between items-center px-12 py-6 max-w-full">
+<div class="flex items-center gap-2">
+<span class="font-['Dancing_Script'] text-3xl text-[#c0392b] dark:text-[#ef4444] leading-none">Gift Something They'll Never Forget</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#c0392b] font-bold border-b-2 border-[#795900] pb-1 transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Shop</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Build a Hamper</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Occasions</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Corporate</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-stone-700 hover:text-primary transition-colors" data-icon="search">search</button>
+<button class="material-symbols-outlined text-stone-700 hover:text-primary transition-colors" data-icon="favorite">favorite</button>
+<button class="material-symbols-outlined text-stone-700 hover:text-primary transition-colors" data-icon="person">person</button>
+<button class="material-symbols-outlined text-stone-700 hover:text-primary transition-colors" data-icon="shopping_cart">shopping_cart</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative overflow-hidden pt-12 pb-24 px-6 md:px-12 bg-surface">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 z-10 space-y-8">
+<div class="space-y-2">
+<span class="font-accent text-primary text-2xl">A gesture of love</span>
+<h1 class="font-headline text-5xl md:text-7xl text-primary-container leading-tight font-bold italic">
+                        Gift Something They’ll Never Forget
+                    </h1>
+</div>
+<p class="font-body text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                    Build your perfect hamper — one love-filled item at a time. Curated with care, delivered with soul.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-secondary text-white px-8 py-4 rounded-lg font-bold text-lg shadow-lg hover:shadow-xl transition-all gold-shimmer-hover transform hover:-translate-y-1">
+                        Build Your Hamper
+                    </button>
+<button class="border-2 border-secondary text-secondary px-8 py-4 rounded-lg font-bold text-lg hover:bg-secondary/5 transition-all transform hover:-translate-y-1">
+                        Shop Ready Gifts
+                    </button>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="relative w-full aspect-square md:aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Premium Gift Hamper" class="w-full h-full object-cover scale-105" data-alt="overhead view of a luxury gift hamper with silk ribbons, dried flowers, artisan chocolates, and a bottle of champagne on a soft pink surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoi9o3HetDxYDcamyJHYG-UiWsUY4gLXOKlw-By5VfUDxVs3c8fA9qnI7X3spwEG-vnNolOQZVlN_sD2R8QtghnbZA2txhcLw0fPheCEQIcQmeFiksOqc9ToSD3jEqPr-X__MCEfVTP5DniPE-w9vGLt1EfXJgSloG3YbXdvtDyG3XxfeD7zHEyP-E3heZoW2nDhAm0ndRRVSS3n98yXCNyL2Gz6v-FsQvLS96FCNA9CqfY71IBstNkS6gZZfsSDN9ot3OR2k5hUqJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+<!-- Decorative elements -->
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-tertiary-fixed rounded-full blur-3xl opacity-50"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-fixed rounded-full blur-3xl opacity-30"></div>
+</div>
+</div>
+</header>
+<!-- Occasion Chips Scroll -->
+<section class="py-12 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<h3 class="font-headline text-2xl mb-8 text-on-surface-variant italic">Find gifts for...</h3>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4 -mx-2 px-2">
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">🎂</span>
+<span class="font-medium group-hover:text-primary">Birthday</span>
+</button>
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">💍</span>
+<span class="font-medium group-hover:text-primary">Anniversary</span>
+</button>
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">🎊</span>
+<span class="font-medium group-hover:text-primary">Festival</span>
+</button>
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">👶</span>
+<span class="font-medium group-hover:text-primary">Baby Shower</span>
+</button>
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">💼</span>
+<span class="font-medium group-hover:text-primary">Corporate</span>
+</button>
+<button class="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group">
+<span class="text-xl">💖</span>
+<span class="font-medium group-hover:text-primary">Just Because</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Hampers Carousel (Bento-style Grid) -->
+<section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="font-accent text-primary text-xl">Handpicked Excellence</span>
+<h2 class="font-headline text-4xl text-on-surface font-bold">Featured Bestsellers</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 group" href="#">
+                View All Collection 
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Large Featured Card -->
+<div class="md:col-span-2 relative group rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all bg-white">
+<div class="aspect-[16/9] w-full overflow-hidden">
+<img alt="Bestseller Hamper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="luxury chocolate and wine hamper on a rustic wooden table with soft candle light and velvet ribbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAFNoTg7Qb7C32ttcgLV2XGzZuVc3NnFkRS8lpxGzGe6lLwz-BDevocDkpxvJA09XL-MbUPISKLoa5ll6n5uKmsGl3t90eLyKPrKiilEEWWTjo3fGStdk8aOWvWVic1pLq-hFnyl3jCmcGyOSSQMpKPKR2a-ZVhIzzYDYjtMs6amNVHS0EWcUSJifFmdGPwFDfmuWaRP15IrSVu3bSCgELy_D7dHzMUFqnY9c_s0pCjDz6mGKlNesA9Ozg-pWYelf4xyY8qRIjArKi"/>
+</div>
+<div class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase">Limited Edition</div>
+<div class="p-8 flex justify-between items-end">
+<div>
+<h3 class="font-headline text-2xl font-bold mb-2">The Midnight Indulgence</h3>
+<p class="text-on-surface-variant">Fine wine, dark cocoa, and artisan crackers.</p>
+</div>
+<div class="text-right">
+<span class="font-mono text-xl font-bold text-primary">$189.00</span>
+<button class="block mt-2 bg-secondary-container text-on-secondary-container p-3 rounded-full gold-shimmer-hover transition-all">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Side Card 1 -->
+<div class="relative group rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all bg-white">
+<div class="aspect-square w-full overflow-hidden">
+<img alt="Wellness Hamper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="organic wellness gift box with lavender candles, essential oils, and a soft linen eye mask on a marble tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZNv-FIe2c9hd8izLwTK18QSV0RHzmGXMUuRF9aCz1k330kj-o5CD7dq1x26QjtNu-ewkCFZWsTbCMJf54mqniG1V9pCJdlpLedSDni1LJjKBEUQLO0g6WxpegzTRQjLh81Mh9S4rq146tGnt-7Zyg4Sk34yTcV2xPk-te_mOppmeYhRptQ6JI0tpQrT-pv1m5XOeR_q1iR4Pw_gjDO49U5GpKmYejcPTlxTa-eKh4xbw4pvT5QotvUmIJenEJSaPUxSneIYZX4K94"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline text-xl font-bold mb-1">Morning Serenity</h3>
+<p class="text-on-surface-variant text-sm mb-4">Organic teas &amp; botanical skincare.</p>
+<div class="flex justify-between items-center">
+<span class="font-mono text-lg font-bold text-primary">$125.00</span>
+<button class="bg-secondary-container/20 hover:bg-secondary-container text-on-secondary-container p-2 rounded-full transition-all">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row below -->
+<div class="relative group rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all bg-white">
+<div class="aspect-square w-full overflow-hidden">
+<img alt="Baby Hamper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="luxury newborn baby gift set with organic cotton onesie, plush toy, and wooden rattle in a woven basket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBehLCx9N3p3eqT-mJm8KSGvPDb5vlRsYmCcXrsZuYZjMwcxkBG244E2C7L-S5B1QSKoqon8SMwETLTLngMDBTEmW6UCdvX6Wn75zPqc5iAFMmvt_dK5FbbajFYk1lR9XY7kXT9RV2H0f9QOqfwU5irEu4W7nXN6VauUpWHeTng-bI06llw1is6TAr_Yvs7AzIasg2YbFgZImicKHRi79u-Za_Yd3N_9Sf9j82P2iz-yyFuN9_59dKOGh29RwKm6HcbgnwXKpqffky_"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline text-xl font-bold mb-1">Little Wonder</h3>
+<p class="text-on-surface-variant text-sm mb-4">Cotton basics &amp; wooden keepsakes.</p>
+<div class="flex justify-between items-center">
+<span class="font-mono text-lg font-bold text-primary">$95.00</span>
+<button class="bg-secondary-container/20 hover:bg-secondary-container text-on-secondary-container p-2 rounded-full transition-all">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 relative group rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all bg-white flex flex-col md:flex-row">
+<div class="md:w-1/2 overflow-hidden h-full">
+<img alt="Corporate Hamper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="elegant corporate thank you hamper with premium coffee beans, a leather journal, and gold pen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC3q5ASFDB516dk7rJPf8iicMQT6ngtFfgxvXst0ZbwmMoNivKYv8C67hke8KXe91X7PwpnF-hYHJxO4gyoDRsRcWJVlsz1OC_2p8r6sgqGGEbtvtU4lLMJRgmYTrXA4vGN7zumdOjfxH_8DKaq3thfqWqlL-W7C2E-eqYeAs9raxOi3_rsaZogYpeViQya86tsmiWuBm8T5hKBY_ewTL40pb4gcmjBSEN67YNoZ4iVFYsF5BWAHW8QRHLTNcJkZjReLlVssAbLqcj"/>
+</div>
+<div class="md:w-1/2 p-10 flex flex-col justify-center">
+<span class="font-accent text-primary text-lg mb-2">Professional Gratitude</span>
+<h3 class="font-headline text-3xl font-bold mb-4 italic">The CEO Suite</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">A sophisticated selection designed to leave a lasting impression on partners and peers alike.</p>
+<div class="flex items-center gap-4">
+<span class="font-mono text-2xl font-bold text-primary">$240.00</span>
+<button class="bg-secondary text-white px-6 py-2 rounded-lg font-bold gold-shimmer-hover transition-all">Customize</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-7xl mx-auto px-6 md:px-12 text-center">
+<span class="font-accent text-primary text-xl">The Magic Process</span>
+<h2 class="font-headline text-4xl text-on-surface font-bold mb-16">Creating Memories is Simple</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+<!-- Step 1 -->
+<div class="space-y-6 relative z-10">
+<div class="w-24 h-24 bg-white rounded-full mx-auto shadow-xl flex items-center justify-center text-secondary border-2 border-secondary/10">
+<span class="material-symbols-outlined text-4xl" data-icon="grid_view">grid_view</span>
+</div>
+<h4 class="font-headline text-2xl font-bold">1. Pick Your Base</h4>
+<p class="text-on-surface-variant">Choose from our curated collection or start with a handcrafted wicker or velvet box.</p>
+</div>
+<!-- Step 2 -->
+<div class="space-y-6 relative z-10">
+<div class="w-24 h-24 bg-white rounded-full mx-auto shadow-xl flex items-center justify-center text-secondary border-2 border-secondary/10">
+<span class="material-symbols-outlined text-4xl" data-icon="edit_note">edit_note</span>
+</div>
+<h4 class="font-headline text-2xl font-bold">2. Personalize</h4>
+<p class="text-on-surface-variant">Add a handwritten note, custom ribbons, or select premium items one by one.</p>
+</div>
+<!-- Step 3 -->
+<div class="space-y-6 relative z-10">
+<div class="w-24 h-24 bg-white rounded-full mx-auto shadow-xl flex items-center justify-center text-secondary border-2 border-secondary/10">
+<span class="material-symbols-outlined text-4xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h4 class="font-headline text-2xl font-bold">3. Deliver Joy</h4>
+<p class="text-on-surface-variant">We wrap it with love and deliver it straight to their door, perfectly timed.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl text-on-surface font-bold italic">Gifts that make them smile</h2>
+<div class="flex justify-center mt-4 text-secondary-container">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-2 text-on-surface-variant font-medium">Over 5,000 Happy Recipients</span>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Customer Joy" class="w-full h-full object-cover" data-alt="candid photo of a young woman laughing while opening a beautifully wrapped gift box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzyj-mXppR6hgEq5JHwWcdpIS_7BP6ShAPMho3Y3F37QNno0-mk_SXgeb0TBX8_ovIgblHjpKVvNRTdkqKdRee8zjOlOf2_9cSFvZWZbfNjgtgbkSc65OoGAx_8my8BunHLc02OypVmAivmt8XgB5K86J7hoHUT0Vqs-UbTHUrJigZkRXQeQXsaJ4UgweA35A9nLYI6ySkC2GnIFinxdarDblNqQeLvZckGsA_qcs-z0LupnFcXwDTWUiNqvhrF_18aJ0ptht2j5q6"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Detail View" class="w-full h-full object-cover" data-alt="close-up of hands tying a golden silk bow on a gift package with scattered flower petals" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgLf5nC7_YcuxgukM7n99RvdB-vaQIMtcovgWaAZ9Niv8IUzzvWxse_0TGHy35r3AaYEgQV0W_HZWjclUJMvb9jT2FcIIlhkuLUuy_Mun4rztkaFP3KniCLTkEHQtxRYIUNh0i_sQoHSyrGqehmGVnd8LLBwzG21hAIm5rAp9VFpBMb4VGlMrUg9azxA8kfz4m0eII-MtFLAbd4GS00lCYD8AZ_H2Bfv6hWVovpbMsuFWpJL2tTFg_j8Mfo0Q_qCwVO1Bi1k5Z3bOl"/>
+</div>
+<div class="hidden md:block aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Hamper Lifestyle" class="w-full h-full object-cover" data-alt="lifestyle shot of a gift basket sitting on an elegant breakfast table with coffee and sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfVwfrhJ4zxXSJyNiI4FMetmZeFeSfsGKun9OYFBKbjuVD_tbthyuEKhXs_RpQOuuHOv4Bx3y6r162uknFD3_Dfkr7fkg6Ton3QYSe-ZJC_GMkKUCt3oXqkH6UQsOcXYlkHNjRP6Nn12qJAzJ6bSTd6Dt0XSfs6QgPlJm4J8p9jcC8Qi4C28rkl2tsH393kBI9nBuNb6N3dxbFVG-0nai7HkF6gvDBcTb3zYXjv5kQYe-cIhVDg-XGbpQNWPl_DmTpHPMe8QlwDmEr"/>
+</div>
+<div class="hidden md:block aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Artisan Items" class="w-full h-full object-cover" data-alt="flat lay of artisan food items including honey jars, crackers, and chocolates arranged artistically" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqmMtyAXhJ0EmDyAu_VSSe_gADGKoLD_ANuMNTMq2zTHSSr_dMIu5TScCygNHmD3X2FpyrPV2c1Kh54jIMdp1k4AZxqAkp-yfdgN2BBFMYUUtANNO8CYGibuFt7uBtkHJjMaw8gXrV7_vYIYLoCAvY1vrDoYs6STL4TkuMYU8pMfY2MadFUr7DNkfVe1WH0k7tBjcGeU5jJWOeLHK3aZe2w-YG6PB7ikBKnMEe4kcQTZX5bA_e80qDsmv-tNiPGB9eX3dI11ruSz-P"/>
+</div>
+<div class="hidden lg:block aspect-square rounded-lg overflow-hidden grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="Happy Couple" class="w-full h-full object-cover" data-alt="couple hugging with a gift box visible on the table behind them" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW7EYoislAoiHHBpqkCiqh3HaB4hxZatb30Cp7vk1FBm_0vfkmM0S3q1Spd5H0tcPZqwZvenJK7i_HHuYYRd-5rXvDXzcKHJvBTroM5TJhuB1gz-dwht76vl53isIS3wQMIwgum8qkowbgsVwlcY_0xkzyvuaTgcg6BHrBT6KgkdXIQhmXvoVVeyMDH4rGX-GZ7ALZBK4nJBQQcx5wZU2cJbWSoOUdrD3_VZkk96TbnnZKw6Jh0lgScjiVyJ6L6S-PlF4UROVn88yh"/>
+</div>
+</div>
+<div class="mt-16 bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/10 flex flex-col md:flex-row items-center gap-8 italic">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0">
+<img alt="Customer" class="w-full h-full object-cover" data-alt="portrait of a smiling woman with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcSSKmmccwd1VM63YJn_KD_gG8RcBAQyySpkPiINRYGZfS3lFCBX4tGQfGqwPTROxPKcKTzbAJp8ltBr-dmTumywFe424Gx60Y24iA8_BHVVQTPr7_Xiq5yINPrQTWxJlD1nmfGH8fpmmQq0EVutE-KE_iFcmhDtYfVzsb8dCqHHmuBmQKUBGrCEJYJV5h69OmzoAUaQke8e2d8599LU1JSC4ZpCmPZO6tZgA6fvKnR6rNrDnYvBlh0r-QiM2q-JoZEbWAlPxAuUj2"/>
+</div>
+<p class="text-xl text-on-surface leading-relaxed text-center md:text-left">
+                    "I wanted something truly unique for my sister's wedding. The 'Build Your Hamper' option was so intuitive, and the quality of the items was just stunning. She hasn't stopped talking about it!"
+                </p>
+<div class="shrink-0 text-center md:text-right">
+<span class="block font-bold not-italic">Sarah J. Miller</span>
+<span class="text-sm text-on-surface-variant not-italic">Verified Customer</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Badges Section -->
+<section class="py-12 border-y border-outline-variant/10 bg-surface">
+<div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform" data-icon="local_shipping">local_shipping</span>
+<div>
+<h5 class="font-bold text-sm uppercase tracking-wider">Free Delivery</h5>
+<p class="text-xs text-on-surface-variant">On orders over $150</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform" data-icon="bolt">bolt</span>
+<div>
+<h5 class="font-bold text-sm uppercase tracking-wider">Same-Day Available</h5>
+<p class="text-xs text-on-surface-variant">Order by 12 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform" data-icon="edit_calendar">edit_calendar</span>
+<div>
+<h5 class="font-bold text-sm uppercase tracking-wider">100% Customizable</h5>
+<p class="text-xs text-on-surface-variant">Make it yours</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform" data-icon="eco">eco</span>
+<div>
+<h5 class="font-bold text-sm uppercase tracking-wider">Eco Packaging</h5>
+<p class="text-xs text-on-surface-variant">Sustainable &amp; beautiful</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Banner -->
+<section class="py-16 px-6">
+<div class="max-w-5xl mx-auto bg-tertiary-fixed rounded-3xl p-12 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/20 rounded-full -mr-10 -mt-10 blur-2xl"></div>
+<div class="absolute bottom-0 left-0 w-32 h-32 bg-primary/10 rounded-full -ml-10 -mb-10 blur-2xl"></div>
+<div class="relative z-10 space-y-6">
+<h2 class="font-headline text-3xl md:text-4xl text-on-tertiary-fixed font-bold italic">Get 10% off your first hamper 🎀</h2>
+<p class="text-on-tertiary-fixed-variant text-lg max-w-lg mx-auto">Join our inner circle for exclusive gifting guides, new arrivals, and special treats.</p>
+<form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-4">
+<input class="flex-grow bg-white/50 backdrop-blur-sm border-none rounded-lg px-6 py-4 text-on-surface placeholder:text-on-surface-variant/60 focus:ring-2 focus:ring-secondary transition-all" placeholder="Enter your email address" type="email"/>
+<button class="bg-primary text-white px-8 py-4 rounded-lg font-bold hover:bg-primary/90 transition-all shadow-md">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#8B0000] dark:bg-stone-950 text-[#fff8f8] w-full pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+<div class="space-y-6">
+<span class="font-['Dancing_Script'] text-2xl text-white">Gift Something They'll Never Forget</span>
+<p class="font-['Be_Vietnam_Pro'] text-sm text-[#fff8f8]/80 leading-relaxed">
+                    Elevating the art of gifting through curated experiences and handcrafted moments. Every hamper tells a story.
+                </p>
+</div>
+<div class="space-y-6">
+<h6 class="font-bold tracking-widest uppercase text-xs">Customer Care</h6>
+<ul class="space-y-3 font-['Be_Vietnam_Pro'] text-sm tracking-wide">
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Track Your Order</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Shipping Policy</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Corporate Gifting</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">FAQs</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h6 class="font-bold tracking-widest uppercase text-xs">Explore</h6>
+<ul class="space-y-3 font-['Be_Vietnam_Pro'] text-sm tracking-wide">
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Our Story</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Shop All</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Blog</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h6 class="font-bold tracking-widest uppercase text-xs">Connect With Us</h6>
+<div class="flex gap-4">
+<a class="text-[#fff8f8]/80 hover:text-[#ffc641] transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-[#fff8f8]/80 hover:text-[#ffc641] transition-colors" href="#"><span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span></a>
+</div>
+<ul class="flex flex-wrap gap-x-4 gap-y-2 font-['Be_Vietnam_Pro'] text-sm">
+<li><a class="text-[#fff8f8]/80 hover:text-white" href="#">Instagram</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white" href="#">Pinterest</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white" href="#">WhatsApp</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white" href="#">Facebook</a></li>
+<li><a class="text-[#fff8f8]/80 hover:text-white" href="#">Payment Methods</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 mt-16 pt-8 border-t border-white/10 text-center">
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#fff8f8]/60">
+                © 2024 Gift Something They'll Never Forget. Made with 💛 for every gifting moment.
+            </p>
+</div>
+</footer>
+</body></html>

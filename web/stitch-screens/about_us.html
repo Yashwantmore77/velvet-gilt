@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Velvet &amp; Gilt</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;family=Be+Vietnam+Pro:wght@300;400;500;700&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline-variant": "#e1bfb9",
+                      "tertiary-fixed": "#ffd9e4",
+                      "on-tertiary-container": "#ffe4eb",
+                      "on-error": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f9f2f2",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#f6efef",
+                      "surface-container": "#f3ecec",
+                      "on-error-container": "#93000a",
+                      "tertiary-container": "#8d5b6e",
+                      "secondary-container": "#ffc641",
+                      "surface": "#fff8f8",
+                      "on-surface-variant": "#59413d",
+                      "on-secondary-fixed": "#261a00",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#8e130c",
+                      "inverse-surface": "#333030",
+                      "on-primary-fixed": "#410000",
+                      "surface-tint": "#b02d21",
+                      "secondary-fixed": "#ffdfa0",
+                      "surface-container-highest": "#e7e1e1",
+                      "surface-variant": "#e7e1e1",
+                      "secondary": "#795900",
+                      "on-surface": "#1d1b1b",
+                      "primary-fixed": "#ffdad5",
+                      "tertiary": "#724455",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-container": "#715300",
+                      "tertiary-fixed-dim": "#f2b6cb",
+                      "on-tertiary-fixed": "#330f1f",
+                      "background": "#fff8f8",
+                      "primary-container": "#c0392b",
+                      "error-container": "#ffdad6",
+                      "primary": "#9e2016",
+                      "on-secondary-fixed-variant": "#5c4300",
+                      "on-tertiary-fixed-variant": "#65394b",
+                      "on-primary-container": "#ffe5e1",
+                      "primary-fixed-dim": "#ffb4a9",
+                      "inverse-primary": "#ffb4a9",
+                      "secondary-fixed-dim": "#f6be39",
+                      "outline": "#8d706c",
+                      "surface-dim": "#dfd8d9",
+                      "surface-container-high": "#ede7e7",
+                      "surface-bright": "#fff8f8",
+                      "on-background": "#1d1b1b",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "1rem",
+                      "xl": "1.5rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Newsreader", "serif"],
+                      "body": ["Be Vietnam Pro", "sans-serif"],
+                      "label": ["Be Vietnam Pro", "sans-serif"],
+                      "display": ["Newsreader", "serif"],
+                      "accent": ["Dancing Script", "cursive"],
+                      "mono": ["DM Mono", "monospace"]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gold-shimmer:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 100%);
+        }
+        .asymmetric-overlap {
+            margin-top: -10%;
+        }
+        .watercolor-chip {
+            border-radius: 2rem 1rem 2.5rem 1.2rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopNavBar -->
+<nav class="w-full top-0 sticky z-50 bg-[#fff8f8] dark:bg-stone-950 no-divider tonal-shift bg-[#f9f2f2] dark:bg-stone-900">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-['Newsreader'] italic tracking-tighter text-[#9e2016] dark:text-red-400">
+                Velvet &amp; Gilt
+            </div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-['Newsreader'] italic text-lg text-[#795900] dark:text-yellow-600 border-b-2 border-[#795900] pb-1 hover:text-[#795900] transition-colors duration-300" href="#">Our Story</a>
+<a class="font-['Newsreader'] italic text-lg text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Collections</a>
+<a class="font-['Newsreader'] italic text-lg text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Bespoke</a>
+<a class="font-['Newsreader'] italic text-lg text-[#1A1A1A] dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Occasions</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-[#9e2016] dark:text-red-500 hover:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="md:hidden text-[#9e2016]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center justify-center overflow-hidden px-8 pt-12">
+<div class="max-w-4xl text-center z-10">
+<span class="font-accent text-3xl text-secondary block mb-4">A Note from Our Founder</span>
+<h1 class="font-display text-6xl md:text-8xl text-primary leading-tight italic mb-8">
+                    We believe every gift should <br/> feel like a hug.
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+                    Velvet &amp; Gilt was born from the quiet joy of a hand-wrapped parcel. We curate moments of connection through artisanal elegance and the timeless art of the concierge.
+                </p>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute top-20 left-10 w-64 h-80 rounded-xl overflow-hidden opacity-20 md:opacity-100 rotate-[-6deg] shadow-2xl">
+<img alt="" class="w-full h-full object-cover" data-alt="Close-up of a luxury gift box wrapped in deep red velvet ribbon with a small gold wax seal on a marble table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdDINuiuYv-pZLKm5d-PMLMxUDEQch6HzGQ1PFawD7wZ6HerQmWOmnGOJFs_mX8oaJgNVuiJdqQXpCgIp1VMvkhToxwgjVLM1-oYS6wwMOY0StUgOZsM-7ICJRQgNoI-awoaUhz0h1uLPtwq4wjuKfOyJn3F0KNi0nkHxdth8sGtf1RnOfze5JXfND8OpA-wr_Nh4yeqaPqNecnvPwGI2W28Ofbc8Mq97wL73fyb-cEMFJnW2H-rb-Ge7Jo6Axhv80jZXIao3hadAB"/>
+</div>
+<div class="absolute bottom-10 right-10 w-72 h-96 rounded-xl overflow-hidden opacity-20 md:opacity-100 rotate-[4deg] shadow-2xl">
+<img alt="" class="w-full h-full object-cover" data-alt="Exquisite champagne gift hamper with artisanal chocolates and silk paper inside a high-end textured box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLlq83VmfFgVbgWb0a5H7oEopLxQcoqGtm5kMQCuVf6VdhguWLXvOMcfkQPY7I6VkYZM8HYVNCNAJtjQzFFiAqhXoML5jEu3vlX-ERfcDkYkjt_3prou4bdExZb0awwqp7xlNcFQ8fdJSIIK1XXzZ6UK-Z_3Ud4W_8cfrdPZTNkebcFFUNblhpNzQRoNW2WhaxqhxrDr_q17EtnA30-bVnQmIhvpsyiZvUe50SVdiX0ZuNBzz7EE5zxGHINRAQgZOcDfaMb8pGt15q"/>
+</div>
+</section>
+<!-- Our Journey Editorial Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-6 relative">
+<div class="rounded-xl overflow-hidden shadow-xl aspect-[4/5] relative z-20">
+<img alt="" class="w-full h-full object-cover" data-alt="Artisan hands carefully folding crimson silk ribbon over a handcrafted cream-colored gift box in a sunlit workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNqbHiTl4pI_AeURfZUqsjnGLPu-mMa_yKvWLphXLWftYvofFwaUHuHUD1IdHmy7SN0Dmw1mv4-wUseIl6V6U9Q6IWDtmrjkclTjxaE1glxBN0XwBve2nJdjkyiTQL4IusvIIHSr9aVz9Xj_mPKrxUfvAK3I0A8Sn8aFhwzwnzJ_7Zel4I5n46uwUKoIei9z4AfJ4nMGFiGI5uJIA0ahkOpAmT_QuLA12Hpp_arc0B7yPLQwCq_-KdY3p86KCb22BK5_gA4qybY8Bb"/>
+</div>
+<div class="absolute -bottom-12 -right-12 w-64 h-64 bg-surface rounded-xl p-4 shadow-lg z-30 hidden lg:block">
+<img alt="" class="w-full h-full object-cover rounded-lg" data-alt="Macro shot of premium stationery with gold embossed lettering and a vintage fountain pen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS1zWEf-0eLYDpRBfME82yTuo60G9m4oZrNNB8zr659hcpIAUsZaX1E_tuDsqwNpra6ep_VHiphyvxl7-vnIRLzCEYvrso4mwBQ4fz_8exymim3SSRxzwSriMomhZ7S4m9C7GCZ1zrcjPhqR7thqs1KNbMX7NC6llt6TyhBy5EFGIBBXMJ6AZGW92_oBReHwiydc2t9liZQGWjmosy8DwaJfhqxuTDxAVJVo6pMy9rFJqQ6QEUSTXqHTWYbxEHucih_w9TfQBcO_io"/>
+</div>
+</div>
+<div class="md:col-span-6 space-y-8">
+<span class="font-accent text-2xl text-secondary">Est. 2018</span>
+<h2 class="font-display text-5xl text-primary leading-tight">Our Journey: From a Single Ribbon to a Global Embrace</h2>
+<div class="space-y-6 text-on-surface-variant font-body text-lg leading-relaxed">
+<p>
+                            What began in a small studio in Mayfair has grown into a sanctuary for those who value the language of giving. Every hamper we craft is a testament to the artisans who pour their soul into the details.
+                        </p>
+<p>
+                            We travel the globe to source only the finest—from the silkiest ribbons of Lyon to the most decadent chocolates of Brussels. Our purpose is simple: to make the distance between you and your loved ones feel just a little bit shorter.
+                        </p>
+</div>
+<button class="group flex items-center space-x-2 text-primary font-bold transition-all">
+<span class="font-accent text-2xl underline decoration-secondary underline-offset-8">Explore our process</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Behind the Scenes - Asymmetric Grid -->
+<section class="py-24 px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-display text-4xl text-primary mb-2">The Art of the Unboxing</h2>
+<div class="w-24 h-0.5 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="space-y-8">
+<div class="rounded-xl overflow-hidden h-80 group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Collection of multi-colored silk ribbons neatly organized on vintage wooden spools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4C-Wq8gm5mWTSOBakEhg7fsV3OMTPKEQabYo5uGIBCDGEFd2WJZm1QlhKuyVjIfFOeTwRfiUN8ZE4Q6Ql4QE2dnPnivAkQ7H0W4sfXzKEgjEVg-0_2i15pgkVIQYlUk3KIMUZd7QujUxGrNRk2ZG6z6cOGD50DjDaqOifqbQg_wsMNJLvMsziaLGuzGjDVC9JX1jie4-rY4lm8-2sNR3X6qtbSFdWBPGLYOM9_LnB9jTWgE0huODnsg6tkhZfTRyPEitqushWbLnd"/>
+</div>
+<div class="p-8 bg-surface-container-low rounded-xl">
+<h3 class="font-headline text-2xl text-primary mb-4 italic">Material Honesty</h3>
+<p class="text-on-surface-variant italic">"We only use materials that feel good to the touch. If it doesn't evoke a smile, it doesn't make the box."</p>
+</div>
+</div>
+<div class="md:pt-16">
+<div class="rounded-xl overflow-hidden h-[500px] group shadow-2xl relative">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Overhead view of an artisanal packing station with luxury papers, botanical sprigs, and gold twine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD32z_y8Cgo_rIJ5rL1CheTdno-7Z-P0vYOKyd7UqCACN8bU_ro_0NlOamcJDfoxX2YG7erithQgNzsZjOlBtoCUgx9ubhU_BWGsT5ak_TZ_eygH7w687ikttWv51u_jmMbMMkJBNIZ7xj_PPIurpC6KoJ7kjVGr34XFw42sS5oYtdbMtyjRDaLdEybz6JLTsjhRooxhRdoEXMywA1mWjnn_ya8hUka8astNWjYbe_FUx4k3QOcu4jKDAl-AYT5Pl0XbbeJqb8fhGAo"/>
+<div class="absolute bottom-6 left-6 right-6 p-4 bg-white/60 backdrop-blur-md rounded-lg">
+<p class="font-mono text-xs uppercase tracking-widest text-secondary font-bold">In the Studio</p>
+</div>
+</div>
+</div>
+<div class="space-y-8 md:-mt-8">
+<div class="p-8 bg-primary text-on-primary rounded-xl">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-headline text-2xl mb-4 italic">The Final Touch</h3>
+<p class="opacity-90">Every gift is finished with a personalized calligraphy note and our signature gold wax seal.</p>
+</div>
+<div class="rounded-xl overflow-hidden h-80 group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Elegant display of several premium gift hampers stacked artistically against a soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRcxC6st77O2Ez6TQ_D9YCDTfQ7R7yStQrVarciIAaFUuE2i3K2AXjdIKaLAJd6K1FD6Ts7SjGWtsj4UJwKXV-IeqdWJGe3BAPyd7MP_4YZFb3zB9WjRjvOXoZiq7ZFARynMB9pN5VYq6WYxMJIsWxPq0ab7a9SpqTuVbMf7fqMljGgE2PT5iAnZYvM7Uwvkk8d6cP4adGkxTAvBSnyJG7Bur21mRIMWrn3NfwsaWFZLBdm3SN-eTsvLPmSq9knOGGGLTpiIge_z4o"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- USPs Bento Grid -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Custom Packaging -->
+<div class="md:col-span-2 bg-surface-container-lowest p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="watercolor-chip bg-tertiary-fixed text-on-tertiary-fixed-variant px-4 py-1 text-sm font-bold inline-block mb-6">Unique</span>
+<h3 class="font-headline text-3xl text-primary mb-4 italic">Custom Packaging</h3>
+<p class="text-on-surface-variant max-w-sm">From engraved wooden crates to velvet-lined boxes, your gift's exterior is as precious as what's inside.</p>
+</div>
+<div class="mt-8 flex items-center text-secondary font-mono text-sm">
+<span class="material-symbols-outlined mr-2" data-icon="deployed_code">deployed_code</span>
+                            Handcrafted boxes
+                        </div>
+</div>
+<!-- Same Day -->
+<div class="bg-secondary text-on-secondary p-10 rounded-xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl" data-icon="bolt">bolt</span>
+<div>
+<h3 class="font-headline text-2xl mb-2 italic">Same-Day Delivery</h3>
+<p class="text-white/80 text-sm">Expressing love shouldn't wait. Available in all major metropolitan areas.</p>
+</div>
+</div>
+<!-- Eco-Friendly -->
+<div class="bg-surface-container-lowest p-10 rounded-xl flex flex-col justify-between border-2 border-transparent hover:border-outline-variant transition-colors">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="eco">eco</span>
+<div>
+<h3 class="font-headline text-2xl text-primary mb-2 italic">Eco-Friendly</h3>
+<p class="text-on-surface-variant text-sm">100% recyclable shipping materials and biodegradable ribbons.</p>
+</div>
+</div>
+<!-- Personal Messages -->
+<div class="md:col-span-4 bg-primary text-on-primary p-12 rounded-xl flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="max-w-md">
+<h3 class="font-headline text-4xl mb-4 italic">Personal Messages</h3>
+<p class="text-on-primary-container text-lg">Send us your words, and our calligraphers will hand-write them onto premium parchment for a truly personal touch.</p>
+</div>
+<div class="flex -space-x-4">
+<div class="w-20 h-24 bg-surface rounded shadow-lg rotate-[-12deg] flex items-center justify-center p-2">
+<div class="w-full h-full border border-dashed border-outline-variant rounded"></div>
+</div>
+<div class="w-20 h-24 bg-surface rounded shadow-lg rotate-[-2deg] flex items-center justify-center p-2">
+<div class="w-full h-full border border-dashed border-outline-variant rounded"></div>
+</div>
+<div class="w-20 h-24 bg-surface rounded shadow-lg rotate-[8deg] flex items-center justify-center p-2">
+<div class="w-full h-full border border-dashed border-outline-variant rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Artisans -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<span class="font-accent text-2xl text-secondary block mb-2">The Hands Behind the Magic</span>
+<h2 class="font-display text-5xl text-primary italic">Meet Our Artisans</h2>
+</div>
+<p class="font-body text-on-surface-variant max-w-sm italic">
+                        The heartbeat of Velvet &amp; Gilt lies in the hands of our master packers and curators.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Portrait of a mature female florist with graying hair smiling in her workshop filled with dried flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG6y8GVHyuX82xoTKJh6fZCruILoZ2gn89GGKL_4G7GIpecKzZp8Y2C-gtU8WmzPfCBEV1MY2chKvqnrCGy30_okD-qvydrje5HMOfqaJ8B-4LcKhFpA48BjrU_NEtQIJICA97HlZRS2fDafk3IPXfLU3WTMgJqW3Y5wE1xscRn-ilApE2EMGOwiRiuSLEKKMiwPC14TjqxUFRSTUNaE2SUFiBQnvAIQ6LKFhRaMwo0q7kLo7xH0nENSUAn42bMxXlIbv1ANAtOaKj"/>
+</div>
+<div>
+<h4 class="font-headline text-2xl text-primary">Elena Rossi</h4>
+<p class="text-secondary font-mono text-sm uppercase tracking-widest mb-4">Master Florist</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Elena ensures that every botanical element in our hampers is chosen for its symbolic meaning and lasting beauty.</p>
+</div>
+</div>
+<div class="space-y-6 group md:mt-12">
+<div class="aspect-[3/4] rounded-xl overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a craftsman's face focused on detailed leather work in a high-end workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEnEVjDsNSAifIeXRhSivJ4h44rP9C7KICfAlTu6ubvbXeMx-9xIpBMXnnZldAGseWJXkda8sDBqbt1K-7UKdJMyg1IWemko2Qic00kFhmGjNkuzG3qj2_CqOyu8On4_XuatiJRd8yyWxICIl2hQYgTS89U6z4IaMjmyy2XGhq_8jq6KE7Iv_bbGR6jiheebbaOmCtZjuuQWKH-ShUbCbiNs6W4tTW3bTdo08pmnFh9Kp2VFigP7FKUH99a-_VN823WwdgUyYbYkeP"/>
+</div>
+<div>
+<h4 class="font-headline text-2xl text-primary">Julian Thorne</h4>
+<p class="text-secondary font-mono text-sm uppercase tracking-widest mb-4">Packaging Designer</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Julian engineers our bespoke wooden crates, balancing structural integrity with aesthetic grace.</p>
+</div>
+</div>
+<div class="space-y-6 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Artistic portrait of a young woman with a calm expression, wearing a linen apron in a minimalist studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_-I6w_1Id_I1wE7-RhQAiENZMilpRGiHvAuzOard38yOThOro-dwl2rzA9bp9CD4QEF7845-2nhpHuN0q6980WkvvbSQzH2gaU1XO93v-ddcQ0wdBVMT-uD9D_GpYJWo18Pt1xnuwpAVCkGiVG1elkbWImBuLeEdamFRaYJWTNtwIq1CvA1ficRF_bStqLY461iTzuTfOLMppRjenLq_yqVPtd2VniZQSL5DUDwEsAoJFoEBUF8U4TID_NYcbyoHq5DYLXdlfbSK9"/>
+</div>
+<div>
+<h4 class="font-headline text-2xl text-primary">Sarah Chen</h4>
+<p class="text-secondary font-mono text-sm uppercase tracking-widest mb-4">Lead Calligrapher</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Sarah transforms your sentiments into beautiful hand-scripted keepsakes using traditional nib and ink.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-primary text-on-primary text-center px-8">
+<div class="max-w-2xl mx-auto">
+<span class="font-accent text-3xl mb-4 block">Ready to share the love?</span>
+<h2 class="font-display text-5xl italic mb-10 leading-tight">Create a memory that lasts <br/> long after the box is opened.</h2>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+<a class="px-10 py-4 bg-secondary text-on-secondary rounded-lg font-bold text-lg gold-shimmer transition-all duration-300 shadow-xl" href="#">
+                        Shop Collections
+                    </a>
+<a class="px-10 py-4 border border-on-primary text-on-primary rounded-lg font-bold text-lg hover:bg-white/10 transition-all" href="#">
+                        Consult a Concierge
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-3xl mt-20 bg-[#f9f2f2] dark:bg-stone-900 padding-based-grouping">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto space-y-8 md:space-y-0">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-['Newsreader'] text-xl text-[#9e2016] dark:text-red-400 mb-4">Velvet &amp; Gilt</div>
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#1A1A1A] dark:text-stone-400 max-w-xs text-center md:text-left">
+                    © 2024 Velvet &amp; Gilt. Crafted for the Modern Concierge.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#1A1A1A] dark:text-stone-400 hover:text-[#9e2016] underline-offset-4 decoration-[#795900] opacity-80 hover:opacity-100 transition-opacity" href="#">Sustainability</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#1A1A1A] dark:text-stone-400 hover:text-[#9e2016] underline-offset-4 decoration-[#795900] opacity-80 hover:opacity-100 transition-opacity" href="#">Contact Us</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#1A1A1A] dark:text-stone-400 hover:text-[#9e2016] underline-offset-4 decoration-[#795900] opacity-80 hover:opacity-100 transition-opacity" href="#">Shipping</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#1A1A1A] dark:text-stone-400 hover:text-[#9e2016] underline-offset-4 decoration-[#795900] opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a>
+</div>
+<div class="flex space-x-6">
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="mail">mail</span>
+</div>
+</div>
+</footer>
+</body></html>

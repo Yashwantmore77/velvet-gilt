@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Confirmation | The Modern Concierge</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Be+Vietnam+Pro:wght@100;300;400;500;700&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@300;400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#65394b",
+                    "surface-container-high": "#ede7e7",
+                    "inverse-on-surface": "#f6efef",
+                    "primary": "#9e2016",
+                    "surface-dim": "#dfd8d9",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "inverse-surface": "#333030",
+                    "tertiary-fixed-dim": "#f2b6cb",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1b1b",
+                    "on-primary-container": "#ffe5e1",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#8d5b6e",
+                    "on-tertiary-container": "#ffe4eb",
+                    "surface-container-highest": "#e7e1e1",
+                    "surface-container": "#f3ecec",
+                    "on-secondary-fixed": "#261a00",
+                    "primary-container": "#c0392b",
+                    "on-background": "#1d1b1b",
+                    "surface-variant": "#e7e1e1",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-surface-variant": "#59413d",
+                    "primary-fixed": "#ffdad5",
+                    "surface-bright": "#fff8f8",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#8e130c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#795900",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#410000",
+                    "error": "#ba1a1a",
+                    "background": "#fff8f8",
+                    "surface-container-low": "#f9f2f2",
+                    "surface": "#fff8f8",
+                    "secondary-fixed-dim": "#f6be39",
+                    "outline": "#8d706c",
+                    "outline-variant": "#e1bfb9",
+                    "secondary-container": "#ffc641",
+                    "inverse-primary": "#ffb4a9",
+                    "surface-tint": "#b02d21",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#ffd9e4",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#724455",
+                    "on-secondary-container": "#715300",
+                    "on-tertiary-fixed": "#330f1f",
+                    "on-secondary-fixed-variant": "#5c4300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        vertical-align: middle;
+      }
+      .font-serif-italic { font-family: 'Newsreader', serif; font-style: italic; }
+      .font-dancing { font-family: 'Dancing Script', cursive; }
+      .font-mono { font-family: 'DM Mono', monospace; }
+      .gold-shimmer:hover {
+        background: linear-gradient(90deg, #795900 0%, #ffc641 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#fff8f8] dark:bg-stone-950 font-serif font-light tracking-wide docked full-width top-0 border-none transition-colors duration-300">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#9e2016] dark:text-red-400">The Modern Concierge</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Our Story</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Collections</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors duration-300" href="#">Corporate</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-[#9e2016] dark:text-red-500 hover:bg-[#f9f2f2] dark:hover:bg-stone-800 p-2 rounded-full transition-all">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="min-h-screen pt-12 pb-24 px-6">
+<!-- Success Content Canvas -->
+<div class="max-w-4xl mx-auto">
+<!-- Hero Celebration Section -->
+<div class="relative text-center mb-16">
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 opacity-20 pointer-events-none">
+<span class="font-dancing text-9xl text-secondary select-none">Cheers</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline italic text-primary leading-tight mb-4 relative z-10">
+                    Your Gift is on its Way!
+                </h1>
+<p class="text-on-surface-variant font-body text-lg max-w-lg mx-auto">
+                    We've received your order and our artisans are now preparing your curation with the utmost care and elegance.
+                </p>
+</div>
+<!-- Bento Layout for Order Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Left Column: Visual & ID -->
+<div class="md:col-span-7 flex flex-col gap-8">
+<!-- Featured Image Card -->
+<div class="relative aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden shadow-sm group">
+<img alt="Luxury Gift Wrapping" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a luxury cream colored gift box being tied with a thick deep red silk ribbon, soft editorial lighting, warm pearl white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkV_kp6JUnTycHyn-IiegAHqnX5vv26J6_y2Il--M4rGk6WWoD4Dh9iFiuKSCdkMR1JvfHLFNiYXSLxoJ8z437mMsKn7RhmlEoqgQ0nFUSc0kZM1v5XQmsVZv5XlvrBDMy1WBVnPWdzvPN_cJNgQusVE4qPk63cazEatUQ60YAIPiOJFSmwLC2Bea0y0eJfNVZeYmaScxjUv4GrsoA9h0AFEQbaAbWQHOrnh1nBXfth5cD4VGPg7MgXzlDvNRmxbr_YnhTkTmk_0H1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<span class="font-dancing text-4xl text-surface-bright drop-shadow-md">Handcrafted for you</span>
+</div>
+</div>
+<!-- Order Identity Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/15">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-xs uppercase tracking-widest text-on-surface-variant font-medium mb-1">Order Identifier</h3>
+<p class="font-mono text-2xl text-secondary">#MC-8829-2024</p>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-4 py-1.5 rounded-full text-sm font-medium">
+                                Processing
+                            </div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<h3 class="text-xs uppercase tracking-widest text-on-surface-variant font-medium mb-1">Estimated Arrival</h3>
+<p class="font-body font-bold text-on-surface">Oct 24, 2024</p>
+</div>
+<div>
+<h3 class="text-xs uppercase tracking-widest text-on-surface-variant font-medium mb-1">Delivery Method</h3>
+<p class="font-body font-bold text-on-surface">Concierge Express</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Summary & Actions -->
+<div class="md:col-span-5 flex flex-col gap-8">
+<!-- Summary Card -->
+<div class="bg-surface-container-low p-8 rounded-xl h-fit">
+<h2 class="font-headline text-2xl text-primary mb-6 border-b border-outline-variant/20 pb-4">Gift Summary</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-16 h-16 bg-surface-dim rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Small preview of artisan chocolates and a bottle of wine in a hamper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCofbEp1dm0dnhtTTdDgmJe40W8D7Ds6F0esd-mI2bmv8eaE32htDzloxQdsIguiEKVjeFtybg7m7Hymwl--3_XsUHyGiOqKmj5UI-zwUD5lEUJMF_C9n6OIkgTvLlxgGzMdOcCCMSlqDG3CDK4ejXRQa5oxKfVqyGwhhKNMrY7O_FeaCHM9obrsTIsdVz94_8IYOtxx59jJUbeeDgaSK9RK3_CjOiRjre6b3iCffE_iFU7276ladUIaECbKGqzkb8WLsoZR34kBYZv"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">The Midnight Soirée</h4>
+<p class="text-sm text-on-surface-variant">Includes Artisan Truffles, Vintage Rosé &amp; Scented Candle</p>
+</div>
+</div>
+<div class="space-y-3 pt-4 border-t border-outline-variant/20">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="font-mono">$245.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Shipping</span>
+<span class="font-mono text-secondary">Complimentary</span>
+</div>
+<div class="flex justify-between items-center pt-4 text-lg font-bold">
+<span class="text-primary">Total Amount</span>
+<span class="font-mono">$245.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-5 rounded-lg font-medium text-lg gold-shimmer transition-all flex items-center justify-center gap-3 shadow-md hover:shadow-lg scale-100 active:scale-95 duration-200">
+<span class="material-symbols-outlined">local_shipping</span>
+                            Track Your Order
+                        </button>
+<button class="flex items-center justify-center gap-3 py-4 text-on-surface-variant hover:text-primary transition-all font-medium border-b border-transparent hover:border-primary/20">
+<span class="material-symbols-outlined">share</span>
+                            Share on WhatsApp
+                        </button>
+</div>
+<!-- Helpful Note -->
+<div class="p-6 bg-surface-container-highest/40 rounded-xl border border-dashed border-outline-variant/40">
+<h4 class="font-headline text-lg italic text-secondary mb-2">A Personal Touch</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            A confirmation email has been sent to <span class="font-bold">hello@customer.com</span>. Need to make a change? Contact our concierge within 2 hours.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f9f2f2] dark:bg-stone-900 w-full px-12 py-16 flex flex-col items-center gap-8 mt-auto font-sans text-sm tracking-tight">
+<div class="text-lg font-serif text-[#9e2016] dark:text-red-400">The Modern Concierge</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all opacity-80 hover:opacity-100" href="#">Shipping &amp; Returns</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#795900] dark:hover:text-amber-500 transition-all opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+<p class="text-stone-500 dark:text-stone-400 text-center">
+            © 2024 The Modern Concierge. Curating Moments of Elegance.
+        </p>
+</footer>
+</body></html>

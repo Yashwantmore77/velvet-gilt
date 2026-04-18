@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hamper Builder | Gift Something They'll Never Forget</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Be+Vietnam+Pro:wght@100;300;400;500;700;900&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#1d1b1b",
+                    "inverse-primary": "#ffb4a9",
+                    "surface-container-high": "#ede7e7",
+                    "surface-variant": "#e7e1e1",
+                    "tertiary-fixed": "#ffd9e4",
+                    "on-tertiary-container": "#ffe4eb",
+                    "on-surface": "#1d1b1b",
+                    "on-tertiary-fixed-variant": "#65394b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#410000",
+                    "outline": "#8d706c",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-surface-variant": "#59413d",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "secondary": "#795900",
+                    "secondary-fixed-dim": "#f6be39",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#330f1f",
+                    "tertiary-container": "#8d5b6e",
+                    "inverse-on-surface": "#f6efef",
+                    "surface-container": "#f3ecec",
+                    "surface-container-low": "#f9f2f2",
+                    "outline-variant": "#e1bfb9",
+                    "primary-container": "#c0392b",
+                    "secondary-container": "#ffc641",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#333030",
+                    "on-primary-container": "#ffe5e1",
+                    "primary": "#9e2016",
+                    "surface-dim": "#dfd8d9",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#715300",
+                    "tertiary": "#724455",
+                    "primary-fixed": "#ffdad5",
+                    "on-primary-fixed-variant": "#8e130c",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-secondary-fixed": "#261a00",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#b02d21",
+                    "surface-container-highest": "#e7e1e1",
+                    "surface": "#fff8f8",
+                    "surface-bright": "#fff8f8",
+                    "tertiary-fixed-dim": "#f2b6cb",
+                    "background": "#fff8f8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Be Vietnam Pro", "sans-serif"],
+                    "label": ["Be Vietnam Pro", "sans-serif"],
+                    "mono": ["DM Mono", "monospace"],
+                    "accent": ["Dancing Script", "cursive"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gold-shimmer:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 50%, #795900 100%);
+            background-size: 200% auto;
+            animation: shimmer 2s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(142, 19, 12, 0.06);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #fff8f8; }
+        ::-webkit-scrollbar-thumb { background: #e1bfb9; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container">
+<!-- Top Navigation Shell -->
+<nav class="sticky top-0 w-full z-50 bg-[#fff8f8]/90 dark:bg-stone-950/90 backdrop-blur-md shadow-[0_20px_40px_rgba(142,19,12,0.06)] flex justify-between items-center px-12 py-6 max-w-full">
+<div class="flex items-center gap-2">
+<span class="font-['Dancing_Script'] text-3xl text-[#c0392b] dark:text-[#ef4444]">Gift Something They'll Never Forget</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Shop</a>
+<a class="text-[#c0392b] font-bold border-b-2 border-[#795900] pb-1 transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Build a Hamper</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Occasions</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Corporate</a>
+<a class="text-stone-700 dark:text-stone-300 font-['Be_Vietnam_Pro'] hover:text-[#c0392b] transition-all duration-300 hover:opacity-80 hover:scale-105" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#c0392b] hover:scale-110 transition-transform">search</button>
+<button class="material-symbols-outlined text-[#c0392b] hover:scale-110 transition-transform">favorite</button>
+<button class="material-symbols-outlined text-[#c0392b] hover:scale-110 transition-transform">person</button>
+<div class="relative">
+<button class="material-symbols-outlined text-[#c0392b] hover:scale-110 transition-transform">shopping_cart</button>
+<span class="absolute -top-2 -right-2 bg-secondary text-on-secondary text-[10px] font-bold px-1.5 py-0.5 rounded-full">3</span>
+</div>
+</div>
+</nav>
+<main class="min-h-screen pt-8 pb-20 px-4 md:px-12 max-w-[1600px] mx-auto">
+<!-- Progress Header -->
+<header class="mb-12 text-center max-w-3xl mx-auto">
+<span class="font-accent text-primary text-2xl mb-2 block">Curate your perfect gift</span>
+<h1 class="font-headline text-5xl italic text-primary mb-10">The Hamper Customizer</h1>
+<div class="relative flex justify-between items-center px-4">
+<div class="absolute top-1/2 left-0 w-full h-px bg-outline-variant/30 -translate-y-1/2 z-0"></div>
+<!-- Step 1 Done -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-label text-xs font-bold tracking-widest text-primary uppercase">Step 1: Box</span>
+</div>
+<!-- Step 2 Active -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container border-4 border-surface flex items-center justify-center shadow-xl">
+<span class="font-mono text-lg font-bold">02</span>
+</div>
+<span class="font-label text-xs font-bold tracking-widest text-secondary uppercase">Step 2: Items</span>
+</div>
+<!-- Step 3 Inactive -->
+<div class="relative z-10 flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container text-outline flex items-center justify-center border border-outline-variant">
+<span class="font-mono text-sm">03</span>
+</div>
+<span class="font-label text-xs font-bold tracking-widest text-outline uppercase opacity-60">Step 3: Message</span>
+</div>
+</div>
+</header>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Left Panel: The Builder -->
+<section class="lg:w-2/3 space-y-10">
+<!-- Step 1 Recap / Box Selection (Condensed) -->
+<div class="bg-surface-container-low rounded-xl p-8 editorial-shadow">
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-headline text-2xl italic text-on-surface">Your Selected Canvas</h2>
+<button class="text-primary font-label text-sm font-bold underline underline-offset-4 hover:opacity-70">Change Box</button>
+</div>
+<div class="flex items-center gap-6 p-4 bg-surface rounded-lg">
+<div class="w-24 h-24 bg-tertiary-fixed rounded-lg overflow-hidden flex items-center justify-center p-2">
+<img alt="" class="w-full h-full object-contain mix-blend-multiply" data-alt="minimalist aesthetic gift box made of premium textured cream paper with a silk gold ribbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1noF0tiCoYXJjGre4cR5olzRIzBdHcDQgYdpbvxZ67SaFxkzoeeMT9jmS5AerwuV9GU49iBa21Bikc0rPr9wW-8ScA6ijk7tPt9mSa1dyLHAjzB3NWxMzofwkJnOzJEADrunHfnhsBrQuj0jP-uY8S2B1yxYLaT1x_Q8F9fE_Yg9EF4CksBv2wRLyHAup9xTxBGGzUc93k_QjFgggKbFgye-Rp2DSqGG7Jl8CyO8G9l3vB7uwcBczQaG7Jg9Kv98h_LgttUZNzX1L"/>
+</div>
+<div>
+<h3 class="font-headline text-xl">The Grand Celebration Box</h3>
+<p class="text-on-surface-variant text-sm">Large • Capacity: Up to 12 items • Deep Crimson Velvet</p>
+<p class="font-mono text-secondary mt-1">$24.00</p>
+</div>
+</div>
+</div>
+<!-- Step 2: Item Selection -->
+<div class="space-y-6">
+<!-- Category Tabs -->
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label text-sm whitespace-nowrap shadow-md">All Delights</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm whitespace-nowrap hover:bg-outline-variant transition-colors">Sweets &amp; Treats</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm whitespace-nowrap hover:bg-outline-variant transition-colors">Floral Accents</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm whitespace-nowrap hover:bg-outline-variant transition-colors">Jewelry</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm whitespace-nowrap hover:bg-outline-variant transition-colors">Cards</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm whitespace-nowrap hover:bg-outline-variant transition-colors">Wellness</button>
+</div>
+<!-- Grid of Items -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Product Card 1 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="artisan chocolate truffles in a gold foil tray, elegant dark chocolate with gold leaf detailing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-UtqzIPtcyC4wuivFJ1lYYOOJS6eQNBZa4db9LOkTDhLu7Oxal2h7KcIGMUJCOV_k4RU6f5_JnganPLtNMNNWbUCWlu207gVblMVMFscqk2zf1-ct1K4CZS5wGvh6qwLpPR7Y7RhlEcRrMZwza7nhGBweReSv8MFSeNmhiS9aUphPLhlfUlUAQxJA40O0Sf9WS8FswIG_EDxyX5T7uKUFzHdehxLWIuSbJUiRTK2MbOcpOvIMdXeuMioMAjNGANxwU2xXLPys_E5F"/>
+<span class="absolute top-2 right-2 bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Popular</span>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Handcrafted Rose Truffles</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$18.50</span>
+<div class="flex items-center gap-3 bg-surface-container rounded-full px-3 py-1">
+<button class="material-symbols-outlined text-sm hover:text-primary">remove</button>
+<span class="font-mono text-xs font-bold">1</span>
+<button class="material-symbols-outlined text-sm hover:text-primary">add</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300 border-2 border-secondary-container">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="a pair of delicate gold earrings with a single pearl, soft lighting on a silk surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQlUN3Ee7R8xxeaGifupv6C7w_n6xkMIjUOuIfnamjmvzE4NfzlRWBQ51meSuBbIl7nnnuys52o8AhjRhetuNQTnqETISeU7t9_kFLPLQoHUPubVl8Us8fNPsZaSp3SC7HKnu1dUxURvxJjkabpFze4yFBzKwGZekJMe-e0WTl8zeXQ6dG2rNWyRfh9HlAWTc0egS0Zh7Gg16zBVjoq7ZA3wRH944IVg_CKcbDb455hoZS8bf9ITet0Jo1FIguQ3ByITCl7WAJYDFw"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Petite Pearl Drop Earrings</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$42.00</span>
+<div class="flex items-center gap-3 bg-secondary text-on-secondary rounded-full px-3 py-1">
+<button class="material-symbols-outlined text-sm">remove</button>
+<span class="font-mono text-xs font-bold">2</span>
+<button class="material-symbols-outlined text-sm">add</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="a minimalist lavender scented candle in a white ceramic jar with a wooden lid, soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqze0xwNbU_aXY1qTOV4zyF6MKupCNnF2tBiPYroZkMn8ZfGgRNsYOcvXc9xCZ55i6lgZZG72UacKWo0x2jnQr6H46LBlcmXvAHXGZcOQdShK-8Z_IpnT7LwTeIW1sX3udigf_K9VX5fN8G03Ms9tyx7CihAdx4LfZlDBz1SN1spSt6ovmjoJ3ychKFfNl8CtV5NViDKw9hJrAKr5n4FVDKJJpJmDBlkdQQInRy4KMYWnJdfkZOR1xsHTjrv7PUAFE6VIULEz-Q7iQ"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Botanical Lavender Candle</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$22.00</span>
+<button class="flex items-center gap-2 bg-primary text-on-primary rounded-full px-4 py-1 font-label text-xs font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="assorted premium macarons in pastel shades of pink, green and lavender on a white platter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD44HJBlxMwidtLGL_eVLkuMdXTr5f5ivEJHzo0YYwAH2pBDrzR0jPj6GgDRJqoIq5EJ5Hr2K5sgdNovebhAvks2aV9Hx2pVw9d6PqL-REDn5Sjpc5jQ6nSM7UdO5rGT3guxDO8QlyI0_lkjb2YT20v5kOqt6o89Qh3HQB9j8YsOYOBilW0reFwLxOYi3MpOsBS4jJzJW9kK_mEfo7C_a_4CnDjkyGANq_VnXihow3kvnNTQ9Zc1wBI-k22XX2N_anSqVQhEsv-yQw-"/>
+<span class="absolute top-2 right-2 bg-primary-fixed text-on-primary-fixed-variant px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Best Seller</span>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Parisian Macaron Selection</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$15.00</span>
+<button class="flex items-center gap-2 bg-primary text-on-primary rounded-full px-4 py-1 font-label text-xs font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="a small bouquet of dried wildflowers wrapped in brown craft paper with a delicate twine bow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbumjwvBMQZscAmKkgZqO8-sOebHFjw719Jla9On9aHlzZ_BKToETsVpHek4VQtwqGfd_e6bKY5n42WL63jlooz9oI1bqYaSGXos-SsaxsrY3Q41HpXxPRjAnV5VwBkxpRpccisTht_f3O_k7pkL2ss6_N9FgeDXdaddNdv6q7X6UCaPXRKvqw9OAAFBF3FQ3acggS4DelBKGJRSjqkeMIwDuhSvP0ozaJNtz1rVDGh9cpjDbyCbXDvYpidILXfWViTYpzfJwKYVBE"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Wildflower Dried Mini-Posy</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$12.00</span>
+<button class="flex items-center gap-2 bg-primary text-on-primary rounded-full px-4 py-1 font-label text-xs font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="bg-surface rounded-xl p-4 editorial-shadow group hover:translate-y-[-4px] transition-transform duration-300">
+<div class="relative aspect-square rounded-lg overflow-hidden mb-4 bg-surface-container">
+<img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="premium leather-bound journal in a rich tan color with blank ivory pages" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyn9oqncfyzAP4FS3A3Ve0q2Ytf36JXRC0Fl34v6NNhXtO3XupXIoQbaVGnVTb7eiWnZSznelpnlb95m3hcdkZZwCyXRRfpjsGgXva0rAhohi6XEcZ8bYVaEby51GvIJdU9Xi9xU8xOCE4t83oxd1ecfrbNPRS4LmJr16f8EbkPDT1xG96p5InJAdrQiWsWtGVDVZlVyVAg8b_p6u_u2PgAyPXX0sysH8rkL2Au-AHPehRz9CfefyAfMXQhMUKW90GxFV05RObRipd"/>
+</div>
+<div class="space-y-2">
+<h4 class="font-headline text-lg italic leading-tight">Artisan Leather Journal</h4>
+<div class="flex justify-between items-center">
+<span class="font-mono text-secondary font-medium">$34.00</span>
+<button class="flex items-center gap-2 bg-primary text-on-primary rounded-full px-4 py-1 font-label text-xs font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add
+                                    </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Panel: Live Preview -->
+<aside class="lg:w-1/3">
+<div class="sticky top-32 space-y-8">
+<div class="bg-surface-container-lowest rounded-2xl p-10 editorial-shadow border border-outline-variant/10">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl">Hamper Preview</h2>
+<span class="font-mono text-xs bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded-full uppercase tracking-tighter">Large Box</span>
+</div>
+<!-- Visual Box Preview -->
+<div class="relative bg-surface rounded-xl aspect-[4/5] overflow-hidden flex flex-col items-center justify-center p-8 border border-outline-variant/20 mb-8">
+<div class="relative w-full h-full border-2 border-dashed border-outline-variant/40 rounded-lg flex flex-col items-center justify-center">
+<!-- Layered Items in Box -->
+<div class="absolute inset-0 flex items-center justify-center flex-wrap gap-2 p-6 overflow-hidden">
+<!-- Item 1 -->
+<div class="w-20 h-20 bg-white rounded-md shadow-md rotate-3 translate-y-4">
+<img alt="" class="w-full h-full object-cover rounded-md" data-alt="overhead view of artisanal chocolates" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-J2gT6Pl7qxVp2UnV7E39pGHIYY3d9kFCh5x1QA4aCWKSM-6pgiOm-rRdFLxxh5Lw47Zvycb-8Rf10RVKb_7M3V_ri7QnBKSHJiqieMLANYZlDoz3ajNn5akdXtGk0WKIovuh5MosOtrAndedkgkWc1HKbtjCA0qupYr0jk5hOtQMhc5YqTVR9ZlE1qUrcwRM7CR7pZtBKVlySaIctRCWY2J48LO8UK2tgBbSMYgI3bBVMuGW4N3pS_MBKmzojQrj9Hp1a2TCMmG8"/>
+</div>
+<!-- Item 2 -->
+<div class="w-24 h-24 bg-white rounded-md shadow-lg -rotate-6 -translate-y-2 translate-x-4">
+<img alt="" class="w-full h-full object-cover rounded-md" data-alt="detail of pearl earrings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSFDE7jy-KfPvpA-JDrBN-i9SigK9nxTe5jrKIt6oLR8b-fktet_iWXouqWpnUFt-Uw3wdaDtNBkDLhsk2c10Zycy2b_3f7KSTpvvQeV8iVOFGjr4Ge_BMP0d3TBzGbwnlCzq0BTkuTnImsOnUgYDKb4AnmCuxk0Il9RBBn8Fe4cQqhsKYAvD9SVntAWDXatC4rodBwCZ7JffoN3b5wbzdeLfPIrj1u9z3ZJ4Kaw3i4xPD3V44zHrduIGM5A6VDFBGzFOp4jg5Qoik"/>
+</div>
+<!-- Placeholder Sparkle -->
+<span class="material-symbols-outlined text-secondary text-4xl absolute bottom-10 right-10 opacity-30">colors_spark</span>
+</div>
+<div class="text-center z-10 px-8">
+<span class="material-symbols-outlined text-outline-variant text-5xl mb-4">inventory_2</span>
+<p class="font-accent text-lg text-outline">Fill with your favorites...</p>
+<p class="font-label text-[10px] uppercase tracking-[0.2em] text-outline-variant mt-2">Space for 9 more delights</p>
+</div>
+</div>
+</div>
+<!-- Real-time Summary -->
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant font-label">The Grand Celebration Box</span>
+<span class="font-mono text-on-surface">$24.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant font-label">Handcrafted Rose Truffles (x1)</span>
+<span class="font-mono text-on-surface">$18.50</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant font-label">Petite Pearl Drop Earrings (x2)</span>
+<span class="font-mono text-on-surface">$84.00</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex justify-between items-baseline">
+<span class="font-headline text-xl italic">Total Investment</span>
+<div class="text-right">
+<span class="font-mono text-3xl font-bold text-secondary">$126.50</span>
+<p class="text-[10px] text-outline-variant uppercase tracking-widest mt-1">Excl. Shipping</p>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-label font-bold text-sm tracking-[0.2em] uppercase gold-shimmer shadow-lg transition-all active:scale-95 flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+                            Finalize &amp; Personalize
+                        </button>
+</div>
+<div class="bg-tertiary-fixed/30 rounded-xl p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary mt-1">auto_awesome</span>
+<div>
+<h4 class="font-headline text-lg italic text-tertiary">Boutique Concierge Tip</h4>
+<p class="text-on-tertiary-fixed-variant text-sm mt-1 leading-relaxed">Our large boxes look best with at least 5 items. Consider adding some floral accents for that editorial unboxing feel.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#8B0000] dark:bg-stone-950 w-full pt-16 pb-8 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+<div class="space-y-6">
+<span class="font-['Dancing_Script'] text-2xl text-white">Gift Something</span>
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#fff8f8]/80 leading-loose">Creating unforgettable moments through curated gifting since 2024. Every box tells a story of love and thoughtfulness.</p>
+</div>
+<div class="space-y-6">
+<h4 class="text-[#fff8f8] font-bold text-sm uppercase tracking-widest">Connect</h4>
+<div class="flex flex-col gap-4">
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Instagram</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Pinterest</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Facebook</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-[#fff8f8] font-bold text-sm uppercase tracking-widest">Support</h4>
+<div class="flex flex-col gap-4">
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">WhatsApp</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Shipping Info</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">FAQs</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-[#fff8f8] font-bold text-sm uppercase tracking-widest">Legal</h4>
+<div class="flex flex-col gap-4">
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Terms of Service</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Privacy Policy</a>
+<a class="text-[#fff8f8]/80 hover:text-white transition-colors text-sm font-['Be_Vietnam_Pro']" href="#">Payment Methods</a>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-white/10 text-center">
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-[#fff8f8]/60">© 2024 Gift Something They'll Never Forget. Made with 💛 for every gifting moment.</p>
+</div>
+</footer>
+</body></html>

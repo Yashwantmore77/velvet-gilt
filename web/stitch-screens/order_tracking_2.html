@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Be+Vietnam+Pro:wght@100;300;400;600;800&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@300;400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#fff8f8",
+                        "primary-container": "#c0392b",
+                        "on-background": "#1d1b1b",
+                        "tertiary-container": "#8d5b6e",
+                        "secondary": "#795900",
+                        "primary-fixed": "#ffdad5",
+                        "surface-bright": "#fff8f8",
+                        "outline": "#8d706c",
+                        "surface-container-low": "#f9f2f2",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#724455",
+                        "on-error-container": "#93000a",
+                        "primary": "#9e2016",
+                        "surface-tint": "#b02d21",
+                        "on-primary-fixed-variant": "#8e130c",
+                        "tertiary-fixed": "#ffd9e4",
+                        "surface-variant": "#e7e1e1",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f6efef",
+                        "surface-container-high": "#ede7e7",
+                        "on-surface": "#1d1b1b",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "on-primary-container": "#ffe5e1",
+                        "tertiary-fixed-dim": "#f2b6cb",
+                        "on-tertiary-container": "#ffe4eb",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#ffb4a9",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#f6be39",
+                        "on-tertiary-fixed": "#330f1f",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e7e1e1",
+                        "outline-variant": "#e1bfb9",
+                        "inverse-surface": "#333030",
+                        "surface-dim": "#dfd8d9",
+                        "surface-container": "#f3ecec",
+                        "secondary-fixed": "#ffdfa0",
+                        "on-tertiary-fixed-variant": "#65394b",
+                        "on-surface-variant": "#59413d",
+                        "secondary-container": "#ffc641",
+                        "on-secondary-container": "#715300",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed": "#410000",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Be Vietnam Pro", "sans-serif"],
+                        "label": ["Be Vietnam Pro", "sans-serif"],
+                        "serif": ["Newsreader", "serif"],
+                        "mono": ["DM Mono", "monospace"],
+                        "script": ["Dancing Script", "cursive"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .gold-shimmer:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 50%, #795900 100%);
+            background-size: 200% auto;
+        }
+        .watercolor-chip {
+            background-color: #ffd9e4;
+            border-radius: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="w-full top-0 sticky z-50 no-border bg-[#f9f2f2] dark:bg-stone-900 flat no shadows">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-serif tracking-tight text-[#9e2016] dark:text-red-500">
+                Velvet &amp; Gilt
+            </div>
+<div class="hidden md:flex items-center space-gap-8 gap-x-12">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors font-serif italic" href="#">Curation</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors font-serif italic" href="#">Occasions</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors font-serif italic" href="#">Bespoke</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#9e2016] transition-colors font-serif italic" href="#">The Journal</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 pt-12 md:pt-24 pb-20">
+<!-- Header Section -->
+<header class="text-center mb-16 md:mb-24 relative">
+<span class="font-script text-primary text-3xl md:text-4xl absolute -top-8 left-1/2 -translate-x-1/2 opacity-70">A gift for you</span>
+<h1 class="font-headline italic font-light text-5xl md:text-7xl text-on-surface tracking-tight mt-4">
+                Track Your Gilded Moment
+            </h1>
+<p class="mt-6 text-on-surface-variant font-body max-w-xl mx-auto text-lg leading-relaxed">
+                Anticipation is part of the experience. Follow your curated selection as it journeys from our atelier to your door.
+            </p>
+</header>
+<!-- Tracking Form -->
+<section class="max-w-3xl mx-auto mb-24">
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-outline-variant/15">
+<div class="grid md:grid-cols-2 gap-8 mb-10">
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold">Order ID</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:ring-0 focus:border-secondary transition-all py-2 font-mono text-lg placeholder:text-stone-300" placeholder="e.g. VG-2024-0812" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs uppercase tracking-widest text-on-surface-variant mb-2 font-semibold">Phone Number</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:ring-0 focus:border-secondary transition-all py-2 font-mono text-lg placeholder:text-stone-300" placeholder="+1 (___) ___ - ____" type="tel"/>
+</div>
+</div>
+<div class="flex justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-lg font-label uppercase tracking-widest text-sm gold-shimmer transition-all duration-500 scale-95 hover:scale-100 flex items-center gap-3">
+                        Find My Gift
+                        <span class="material-symbols-outlined text-lg" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Order Summary & Status Bento Grid -->
+<div class="grid lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Visual Timeline -->
+<div class="lg:col-span-7 bg-surface-container-low p-10 md:p-16 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-12">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<h2 class="font-headline text-3xl italic">Journey Progress</h2>
+</div>
+<div class="space-y-0 relative">
+<!-- Vertical Line Connector (behind) -->
+<div class="absolute left-[23px] top-6 bottom-6 w-0.5 bg-outline-variant/20"></div>
+<!-- Step 1: Placed -->
+<div class="relative flex gap-8 pb-16">
+<div class="z-10 w-12 h-12 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="check">check</span>
+</div>
+<div class="pt-2">
+<h3 class="font-headline text-xl text-on-surface">Placed</h3>
+<p class="text-on-surface-variant text-sm font-mono mt-1 uppercase">October 24, 2024 — 09:12 AM</p>
+</div>
+</div>
+<!-- Step 2: Packed with Love (Current) -->
+<div class="relative flex gap-8 pb-16">
+<div class="z-10 w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0 ring-4 ring-secondary/10 relative">
+<div class="absolute inset-0 rounded-full animate-ping bg-secondary/20"></div>
+<span class="material-symbols-outlined text-on-secondary-container text-xl" data-icon="inventory_2">inventory_2</span>
+</div>
+<div class="pt-2">
+<div class="flex items-center gap-3">
+<h3 class="font-headline text-xl text-secondary font-semibold">Packed with Love</h3>
+<span class="watercolor-chip px-3 py-1 text-[10px] uppercase tracking-tighter font-bold text-on-tertiary-fixed-variant">Current Step</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-2 max-w-sm">Our artisans are hand-wrapping your items in signature silk and gold foil.</p>
+</div>
+</div>
+<!-- Step 3: Out for Delivery -->
+<div class="relative flex gap-8 pb-16">
+<div class="z-10 w-12 h-12 rounded-full bg-surface-container-highest border-2 border-outline-variant/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="pt-2 opacity-60">
+<h3 class="font-headline text-xl text-on-surface">Out for Delivery</h3>
+<p class="text-on-surface-variant text-sm font-mono mt-1 uppercase">Estimated: Oct 26</p>
+</div>
+</div>
+<!-- Step 4: Delivered with Joy -->
+<div class="relative flex gap-8">
+<div class="z-10 w-12 h-12 rounded-full bg-surface-container-highest border-2 border-outline-variant/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="card_giftcard">card_giftcard</span>
+</div>
+<div class="pt-2 opacity-60">
+<h3 class="font-headline text-xl text-on-surface">Delivered with Joy</h3>
+<p class="text-on-surface-variant text-sm font-mono mt-1 uppercase">Final destination</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary & Concierge -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Order Summary Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/15 overflow-hidden relative">
+<div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-9xl" data-icon="verified">verified</span>
+</div>
+<h4 class="font-label uppercase tracking-widest text-xs text-secondary font-bold mb-6">Order Details</h4>
+<div class="flex items-start gap-6 mb-8 group">
+<div class="w-24 h-32 shrink-0 rounded-lg overflow-hidden bg-surface-dim">
+<img alt="" class="w-full h-full object-cover" data-alt="Close-up of a luxury red velvet gift box with a wide gold satin ribbon and dried floral accent" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXTFnOo89Sz5aECyHCSCfjlnQlscRtSw7mCTbQmPdnst6nYk_2UHDVHGMSOOXFMklWLjnQNDRpWG1uhFBJYO7HDR8KZ2lbtxsmQTHd3zZDKlBWEVPmv9YuEtMPBL2WzTJALyMBlqaPeJn8_kjnEWc2C8f1B8fj08Q6Nz6GfrFMmTNrinALfi0827XyRn6qzLipHGLLcmBiZJxpZiKMwQzWRlh-OQ2y7cS1ptgk7DMl_Q8QZKQUtwAJjEUPGdxc0far4qkToH9nIhPR"/>
+</div>
+<div>
+<h5 class="font-headline text-xl italic mb-1">The Midnight Rose Hamper</h5>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-3">Vintage Champagne, Velvet Truffles, and Hand-Poured Candle.</p>
+<span class="font-mono text-sm text-primary">$285.00</span>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/10 space-y-4">
+<div class="flex justify-between items-start">
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-semibold">Delivery To</span>
+<div class="text-right">
+<p class="text-sm font-body">Julianne Sterling</p>
+<p class="text-sm text-on-surface-variant">1124 Mayfair Lane, Unit 4B<br/>London, W1J 7BR</p>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-semibold">Gift Note</span>
+<span class="font-script text-lg text-secondary">"A token of gratitude..."</span>
+</div>
+</div>
+</div>
+<!-- Support Section -->
+<div class="bg-primary/5 p-8 rounded-xl border border-primary/10">
+<h4 class="font-headline text-2xl italic mb-4">Need Assistance?</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">
+                        Our personal concierge is available 24/7 to ensure your gilded moment arrives perfectly.
+                    </p>
+<a class="flex items-center justify-between w-full bg-primary text-on-primary px-6 py-4 rounded-lg group transition-all" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label uppercase tracking-widest text-xs font-bold">Contact Concierge</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<div class="mt-4 flex items-center justify-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Average response: 2 minutes</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 pt-16 pb-8 bg-[#f9f2f2] dark:bg-stone-900 no-border space-y-8 flex flex-col items-center">
+<div class="flex flex-col items-center gap-6">
+<div class="font-serif text-lg text-stone-800 dark:text-stone-200">Velvet &amp; Gilt</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4 px-4">
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-[#9e2016] transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-[#9e2016] transition-colors" href="#">Terms of Service</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-[#9e2016] transition-colors" href="#">Shipping &amp; Returns</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-[#9e2016] transition-colors" href="#">Contact Us</a>
+</div>
+</div>
+<div class="font-sans text-xs uppercase tracking-widest text-stone-400">
+            © 2024 Velvet &amp; Gilt. A Modern Concierge Experience.
+        </div>
+</footer>
+</body></html>

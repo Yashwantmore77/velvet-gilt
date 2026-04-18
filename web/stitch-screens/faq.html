@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;600&amp;family=Dancing+Script&amp;family=DM+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .shimmer-hover:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 100%);
+        }
+        .watercolor-chip {
+            border-radius: 1.5rem;
+            background-color: #ffd9e4;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#261a00",
+                    "surface-dim": "#dfd8d9",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#724455",
+                    "primary-fixed": "#ffdad5",
+                    "on-secondary-container": "#715300",
+                    "on-primary-fixed-variant": "#8e130c",
+                    "surface-tint": "#b02d21",
+                    "surface-container-highest": "#e7e1e1",
+                    "surface-bright": "#fff8f8",
+                    "surface": "#fff8f8",
+                    "tertiary-fixed-dim": "#f2b6cb",
+                    "background": "#fff8f8",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#f3ecec",
+                    "surface-container-low": "#f9f2f2",
+                    "primary-container": "#c0392b",
+                    "outline-variant": "#e1bfb9",
+                    "inverse-on-surface": "#f6efef",
+                    "inverse-surface": "#333030",
+                    "primary": "#9e2016",
+                    "on-primary-container": "#ffe5e1",
+                    "secondary-container": "#ffc641",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "secondary": "#795900",
+                    "outline": "#8d706c",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-surface-variant": "#59413d",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#330f1f",
+                    "tertiary-container": "#8d5b6e",
+                    "secondary-fixed-dim": "#f6be39",
+                    "tertiary-fixed": "#ffd9e4",
+                    "on-tertiary-container": "#ffe4eb",
+                    "on-surface": "#1d1b1b",
+                    "on-tertiary-fixed-variant": "#65394b",
+                    "on-background": "#1d1b1b",
+                    "surface-variant": "#e7e1e1",
+                    "surface-container-high": "#ede7e7",
+                    "inverse-primary": "#ffb4a9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#410000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Be Vietnam Pro"]
+            }
+          },
+        }
+      }
+    </script>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation -->
+<header class="bg-[#fff8f8] dark:bg-stone-950 sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif text-[#9e2016] dark:text-red-500 tracking-tighter">The Modern Concierge</div>
+<div class="hidden md:flex items-center space-x-8 font-['Newsreader'] italic tracking-tight">
+<a class="text-stone-600 dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Curated Collections</a>
+<a class="text-stone-600 dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Bespoke Gifting</a>
+<a class="text-stone-600 dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Sustainability</a>
+<a class="text-stone-600 dark:text-stone-300 hover:text-[#795900] transition-colors duration-300" href="#">Our Story</a>
+</div>
+<div class="flex items-center space-x-6 text-[#9e2016] dark:text-red-500">
+<button class="scale-95 duration-200"><span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span></button>
+<button class="scale-95 duration-200"><span class="material-symbols-outlined" data-icon="person">person</span></button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="bg-surface py-24 md:py-32 px-6">
+<div class="max-w-4xl mx-auto text-center">
+<span class="font-['Dancing_Script'] text-2xl text-secondary block mb-2">Concierge Support</span>
+<h1 class="font-headline text-5xl md:text-7xl italic text-primary leading-tight tracking-tight mb-12">Your Questions, Answered</h1>
+<div class="relative max-w-2xl mx-auto">
+<input class="w-full bg-surface-container-lowest border-b-2 border-secondary/40 focus:border-secondary px-6 py-4 text-lg outline-none transition-all placeholder:text-stone-400 font-body" placeholder="Search our archives..." type="text"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</section>
+<!-- FAQ Categories Bento-ish Layout -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden md:block md:col-span-3 sticky top-32">
+<nav class="space-y-6">
+<a class="block font-headline text-xl text-secondary border-b border-secondary pb-2 transition-all" href="#orders">Orders &amp; Delivery</a>
+<a class="block font-headline text-xl text-stone-500 hover:text-primary transition-all pb-2" href="#customization">Hamper Customization</a>
+<a class="block font-headline text-xl text-stone-500 hover:text-primary transition-all pb-2" href="#returns">Returns &amp; Refunds</a>
+<a class="block font-headline text-xl text-stone-500 hover:text-primary transition-all pb-2" href="#corporate">Corporate Services</a>
+</nav>
+</aside>
+<!-- Accordion Content -->
+<div class="md:col-span-9 space-y-24">
+<!-- Orders & Delivery -->
+<div class="space-y-8" id="orders">
+<div class="flex items-center gap-4">
+<span class="watercolor-chip px-4 py-1 text-on-tertiary-fixed-variant font-label text-xs uppercase tracking-widest">Logistics</span>
+<h2 class="font-headline text-3xl italic text-primary">Orders &amp; Delivery</h2>
+</div>
+<div class="space-y-0 bg-surface-container-low rounded-xl overflow-hidden">
+<!-- Accordion Item 1 -->
+<details class="group border-b border-outline-variant/15" open="">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">How long does shipping take within the UK?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    Our signature hampers are prepared with the utmost care. Standard shipping typically takes 3-5 business days, while our Express Concierge delivery guarantees next-day arrival for orders placed before 1 PM GMT.
+                                </div>
+</details>
+<!-- Accordion Item 2 -->
+<details class="group border-b border-outline-variant/15">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">Can I track my gift in real-time?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    Yes, once your order departs our atelier, you will receive a tracking link via email and SMS. You can monitor the journey of your gift from our door to theirs.
+                                </div>
+</details>
+</div>
+</div>
+<!-- Hamper Customization -->
+<div class="space-y-8" id="customization">
+<div class="flex items-center gap-4">
+<span class="watercolor-chip px-4 py-1 text-on-tertiary-fixed-variant font-label text-xs uppercase tracking-widest">Artisan</span>
+<h2 class="font-headline text-3xl italic text-primary">Hamper Customization</h2>
+</div>
+<div class="space-y-0 bg-surface-container-low rounded-xl overflow-hidden">
+<details class="group border-b border-outline-variant/15">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">Can I swap items in a pre-curated collection?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    To maintain the aesthetic integrity of our collections, we don't offer swaps on pre-curated hampers. However, our "Bespoke" service allows you to build a gift from scratch with your chosen products.
+                                </div>
+</details>
+<details class="group border-b border-outline-variant/15">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">Is handwritten calligraphy available for notes?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    Absolutely. Every Velvet &amp; Gilt gift includes an optional handwritten note, penned by our in-house calligrapher on premium 300gsm cardstock.
+                                </div>
+</details>
+</div>
+</div>
+<!-- Asymmetric Image Break -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-12">
+<div class="relative">
+<img alt="Gift Packaging Detail" class="rounded-xl shadow-xl w-full aspect-[4/5] object-cover" data-alt="close-up of a luxury gift box being tied with a deep red silk ribbon in a sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBID5ir89YKHtbje0FR15slguIL806tOSl0LVWubMjLh6K7-owmqaK8DobXiS7cj152jImYVYxm0aHe_Kj-wZ4MRogMk1JQwE67-ENxXVbhdX7Vsd8EsKTH6VTz4-V99hLh77xpISnnMYrG_H3zvzOO76YgNhOiIGWUg-XmJMOJAIqGtkerlMs83-vgHJSPhy_0uodldHdtqQ9zyaHFLaxbVjkKjpV7TGVwnZ9MMiuV9iF4aDWHd3oDjwPFrB2RkUO8hksPu_E46a0P"/>
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest p-8 rounded-xl shadow-lg max-w-xs hidden md:block border border-outline-variant/20">
+<p class="font-headline italic text-primary text-xl">"The details are not the details. They make the design."</p>
+</div>
+</div>
+<div class="md:pl-12">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary mb-4 block">The Experience</span>
+<h3 class="font-headline text-4xl italic text-primary mb-6">A sensory journey in every box.</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">Each element of our packaging is chosen for its tactile quality, from the weighted cardstock to the scent of dried botanicals nestled within the tissue.</p>
+<a class="inline-flex items-center font-headline italic text-lg text-secondary group" href="#">
+                                Learn about our craft 
+                                <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Returns & Refunds -->
+<div class="space-y-8" id="returns">
+<div class="flex items-center gap-4">
+<span class="watercolor-chip px-4 py-1 text-on-tertiary-fixed-variant font-label text-xs uppercase tracking-widest">Policy</span>
+<h2 class="font-headline text-3xl italic text-primary">Returns &amp; Refunds</h2>
+</div>
+<div class="space-y-0 bg-surface-container-low rounded-xl overflow-hidden">
+<details class="group border-b border-outline-variant/15">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">What is your return policy for perishable items?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    Due to the delicate nature of our food and floral collections, we cannot accept returns on perishable items. If your gift arrives in less than perfect condition, please contact us within 24 hours.
+                                </div>
+</details>
+</div>
+</div>
+<!-- Corporate Services -->
+<div class="space-y-8" id="corporate">
+<div class="flex items-center gap-4">
+<span class="watercolor-chip px-4 py-1 text-on-tertiary-fixed-variant font-label text-xs uppercase tracking-widest">Partnerships</span>
+<h2 class="font-headline text-3xl italic text-primary">Corporate Services</h2>
+</div>
+<div class="space-y-0 bg-surface-container-low rounded-xl overflow-hidden">
+<details class="group border-b border-outline-variant/15">
+<summary class="flex justify-between items-center p-8 cursor-pointer list-none">
+<h3 class="font-headline text-xl md:text-2xl text-on-surface">Do you offer volume discounts for bulk orders?</h3>
+<span class="material-symbols-outlined text-secondary transition-transform group-open:rotate-45" data-icon="add">add</span>
+</summary>
+<div class="px-8 pb-8 text-on-surface-variant leading-relaxed max-w-3xl">
+                                    Yes, we offer bespoke pricing structures for orders exceeding 20 hampers. Please contact our corporate concierge team for a custom quote.
+                                </div>
+</details>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA Section -->
+<section class="bg-surface-container py-24 mb-0">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<h2 class="font-headline text-4xl italic text-primary mb-6">Can't Find Your Answer?</h2>
+<p class="text-on-surface-variant text-lg mb-12 max-w-2xl mx-auto">Our dedicated concierge team is available seven days a week to assist you with any bespoke requests or technical inquiries.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<a class="shimmer-hover inline-flex items-center justify-center px-10 py-4 bg-secondary text-on-secondary rounded-lg font-headline text-lg transition-all duration-300" href="https://wa.me/concierge">
+<span class="material-symbols-outlined mr-2" data-icon="chat">chat</span>
+                        WhatsApp Concierge
+                    </a>
+<a class="inline-flex items-center justify-center px-10 py-4 border-2 border-primary text-primary hover:bg-primary hover:text-on-primary rounded-lg font-headline text-lg transition-all duration-300" href="mailto:hello@velvetandgilt.com">
+<span class="material-symbols-outlined mr-2" data-icon="mail">mail</span>
+                        Email Our Atelier
+                    </a>
+</div>
+<div class="mt-16 flex justify-center items-center gap-8 text-stone-400">
+<div class="flex flex-col items-center">
+<span class="font-label text-xs uppercase tracking-widest mb-2">Response Time</span>
+<span class="font-headline italic text-on-surface text-xl">Under 2 Hours</span>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div class="flex flex-col items-center">
+<span class="font-label text-xs uppercase tracking-widest mb-2">Service Hours</span>
+<span class="font-headline italic text-on-surface text-xl">9AM - 9PM GMT</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f9f2f2] dark:bg-stone-900 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-xl mx-auto">
+<div class="md:col-span-1">
+<div class="text-xl font-serif text-[#9e2016] mb-6 uppercase tracking-tighter">The Modern Concierge</div>
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-stone-600 dark:text-stone-400">Crafting moments of refined elegance and heartfelt connection since 2018.</p>
+</div>
+<div>
+<h4 class="font-headline text-primary mb-6">Collections</h4>
+<ul class="space-y-4 font-['Be_Vietnam_Pro'] text-sm tracking-wide text-stone-600 dark:text-stone-400">
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">The Tea Room</a></li>
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Midnight Botanics</a></li>
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Vintage Reserve</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-primary mb-6">Customer Care</h4>
+<ul class="space-y-4 font-['Be_Vietnam_Pro'] text-sm tracking-wide text-stone-600 dark:text-stone-400">
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Terms of Service</a></li>
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-[#9e2016] underline decoration-stone-300 transition-opacity opacity-80 hover:opacity-100" href="#">Corporate Gifting</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-primary mb-6">Join the Atelier</h4>
+<p class="font-['Be_Vietnam_Pro'] text-sm tracking-wide text-stone-600 dark:text-stone-400 mb-6">Sign up for early access to limited edition launches.</p>
+<div class="flex">
+<input class="bg-transparent border-b border-primary/30 py-2 w-full focus:outline-none focus:border-primary" placeholder="Your email" type="email"/>
+<button class="text-primary ml-2"><span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center font-['Be_Vietnam_Pro'] text-sm tracking-wide text-stone-500">
+            © 2024 The Modern Concierge. Crafted for the Art of Giving.
+        </div>
+</footer>
+</body></html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Dancing+Script:wght@400;700&amp;family=DM+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#65394b",
+                    "surface-container-high": "#ede7e7",
+                    "inverse-on-surface": "#f6efef",
+                    "primary": "#9e2016",
+                    "surface-dim": "#dfd8d9",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "inverse-surface": "#333030",
+                    "tertiary-fixed-dim": "#f2b6cb",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1b1b",
+                    "on-primary-container": "#ffe5e1",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#8d5b6e",
+                    "on-tertiary-container": "#ffe4eb",
+                    "surface-container-highest": "#e7e1e1",
+                    "surface-container": "#f3ecec",
+                    "on-secondary-fixed": "#261a00",
+                    "primary-container": "#c0392b",
+                    "on-background": "#1d1b1b",
+                    "surface-variant": "#e7e1e1",
+                    "secondary-fixed": "#ffdfa0",
+                    "on-surface-variant": "#59413d",
+                    "primary-fixed": "#ffdad5",
+                    "surface-bright": "#fff8f8",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#8e130c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#795900",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#410000",
+                    "error": "#ba1a1a",
+                    "background": "#fff8f8",
+                    "surface-container-low": "#f9f2f2",
+                    "surface": "#fff8f8",
+                    "secondary-fixed-dim": "#f6be39",
+                    "outline": "#8d706c",
+                    "outline-variant": "#e1bfb9",
+                    "secondary-container": "#ffc641",
+                    "inverse-primary": "#ffb4a9",
+                    "surface-tint": "#b02d21",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#ffd9e4",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#724455",
+                    "on-secondary-container": "#715300",
+                    "on-tertiary-fixed": "#330f1f",
+                    "on-secondary-fixed-variant": "#5c4300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Be Vietnam Pro", "sans-serif"],
+                    "label": ["Be Vietnam Pro", "sans-serif"],
+                    "accent": ["Dancing Script", "cursive"],
+                    "price": ["DM Mono", "monospace"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .shimmer-hover:hover {
+            background: linear-gradient(90deg, #795900 0%, #ffc641 50%, #795900 100%);
+            background-size: 200% auto;
+            animation: shine 1.5s linear infinite;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+<!-- Distraction-Free Header (TopAppBar with limited navigation) -->
+<header class="bg-[#fff8f8] dark:bg-stone-950 border-none">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<a class="text-2xl font-serif italic text-[#9e2016] dark:text-red-400 tracking-wide" href="/">
+                The Modern Concierge
+            </a>
+<div class="flex items-center gap-4 text-stone-500 font-label text-sm uppercase tracking-widest">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xs">lock</span>
+                    Secure Checkout
+                </span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Checkout Content (Left Column) -->
+<div class="lg:col-span-7 space-y-16">
+<!-- Step 1: Delivery Details -->
+<section>
+<div class="flex items-baseline gap-3 mb-8">
+<span class="font-price text-primary text-xl">01</span>
+<h2 class="font-headline text-3xl text-on-surface">Delivery Details</h2>
+<span class="font-accent text-primary text-xl ml-2">For your recipient</span>
+</div>
+<div class="space-y-6 bg-surface-container-low p-8 rounded-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Full Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="Recipient's name" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Phone Number</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Street Address</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="Apartment, suite, unit, etc." type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">City</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="Paris" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">State</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="Ile-de-France" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Zip Code</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="75001" type="text"/>
+</div>
+</div>
+<!-- Gift Option Toggle -->
+<div class="pt-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label font-medium text-on-surface">Gift Order</span>
+<span class="text-xs text-outline italic">Hide price from recipient and add luxury wrapping</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Step 2: Delivery Options -->
+<section>
+<div class="flex items-baseline gap-3 mb-8">
+<span class="font-price text-primary text-xl">02</span>
+<h2 class="font-headline text-3xl text-on-surface">Delivery Speed</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<label class="cursor-pointer group">
+<input checked="" class="hidden peer" name="shipping" type="radio"/>
+<div class="p-6 bg-surface-container-low rounded-xl border-2 border-transparent peer-checked:border-secondary peer-checked:bg-surface-container-lowest transition-all">
+<div class="flex flex-col gap-2">
+<span class="font-label font-semibold text-secondary">Standard</span>
+<span class="text-xs text-outline">3-5 Business Days</span>
+<span class="font-price mt-4 text-on-surface">FREE</span>
+</div>
+</div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="shipping" type="radio"/>
+<div class="p-6 bg-surface-container-low rounded-xl border-2 border-transparent peer-checked:border-secondary peer-checked:bg-surface-container-lowest transition-all">
+<div class="flex flex-col gap-2">
+<span class="font-label font-semibold text-secondary">Express</span>
+<span class="text-xs text-outline">1-2 Business Days</span>
+<span class="font-price mt-4 text-on-surface">$12.50</span>
+</div>
+</div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="shipping" type="radio"/>
+<div class="p-6 bg-surface-container-low rounded-xl border-2 border-transparent peer-checked:border-secondary peer-checked:bg-surface-container-lowest transition-all">
+<div class="flex flex-col gap-2">
+<span class="font-label font-semibold text-secondary">Same-Day</span>
+<span class="text-xs text-outline">Order by 11 AM</span>
+<span class="font-price mt-4 text-on-surface">$25.00</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- Step 3: Payment Section -->
+<section>
+<div class="flex items-baseline gap-3 mb-8">
+<span class="font-price text-primary text-xl">03</span>
+<h2 class="font-headline text-3xl text-on-surface">Payment Method</h2>
+</div>
+<div class="space-y-4">
+<!-- UPI -->
+<div class="bg-surface-container-low rounded-xl p-6 flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">payments</span>
+<div>
+<p class="font-label font-medium">UPI Transfer</p>
+<p class="text-xs text-outline">Google Pay, PhonePe, or BHIM</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<!-- Credit Card (Active/Expanded) -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border-2 border-secondary shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">credit_card</span>
+<p class="font-label font-medium text-secondary">Credit / Debit Card</p>
+</div>
+<div class="flex gap-2 opacity-60">
+<img alt="Visa" class="h-4" data-alt="minimalist visa logo in dark blue on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKrzQZuQWE3jFk2waU1hxoLP8MSby8g-33ZsrZuPmcwkiLW8US6pssLsbf-1R4OGhSHvGUBC3QYWX70Y01VEY5PWCutBb-v4tb4ZkdtH5vQJwdfGfBpHsKHUusqGHovQXiPbnDAfUZikwUe619wknmt9Zak10VriHJ7FfTYX8BFymqgXq1g-ZlVjfHC4Sb-DGoAY_BCMcQB_YP8G7FEYGlpr2DHHxdOLJIx67IPkuqroVjxX1oI-MmVLotgsh3fJvvcSdNCllzTosM"/>
+<img alt="Mastercard" class="h-4" data-alt="classic mastercard logo circles in orange and red" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe8-on7fCJ0sk8n-fYEPkA3Q1sUCX01wqwXg6nhVIEldXrjiDds0v-AMRcsPgEYOXtz2ciyk1R7Sq87iDcr_PfQXiUeQdZTk-rRFS-T3aDysyqf31Qf-0VWtoTUBBfg5aA4a0jIKGKIok9YsnyDp-eaPgAG9JJ6a0VIiJp9wVQ9OqOqZLIMo9xUu33m7S81RspnoEpVXfuo1YJIdcAWGd5hpQI9e6XfPvdfKiTarpXzufH4x9S7uP2GU4lhjAnQ_T97iZjrAVujCF0"/>
+</div>
+</div>
+<div class="space-y-6">
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Cardholder Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-body outline-none transition-all" placeholder="As it appears on card" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Card Number</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-price outline-none transition-all tracking-widest" placeholder="0000 0000 0000 0000" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">Expiry</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-price outline-none transition-all" placeholder="MM / YY" type="text"/>
+</div>
+<div class="relative">
+<label class="block text-xs font-label text-outline mb-1 uppercase tracking-tighter">CVV</label>
+<input class="w-full bg-transparent border-b border-outline-variant focus:border-secondary focus:ring-0 py-2 font-price outline-none transition-all" placeholder="123" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<!-- COD -->
+<div class="bg-surface-container-low rounded-xl p-6 flex items-center justify-between cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">local_shipping</span>
+<div>
+<p class="font-label font-medium">Cash on Delivery</p>
+<p class="text-xs text-outline">Pay when your gift arrives</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Order Summary (Right Column - Persistent) -->
+<aside class="lg:col-span-5 sticky top-12">
+<div class="bg-surface-container p-10 rounded-xl space-y-8">
+<h3 class="font-headline text-2xl border-b border-outline-variant pb-4">Order Summary</h3>
+<div class="space-y-6">
+<!-- Product Item -->
+<div class="flex gap-4">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-dim">
+<img alt="Luxury Gift Basket" class="w-full h-full object-cover" data-alt="Close-up of a high-end luxury gift hamper filled with artisan chocolate, wine, and gourmet treats in a dark wicker basket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMKqrZkIP1jfObCv-h-l-qsaTSuoDnXr_BNbjOVTKTs07bO5YGPpA6tCblCs_tK6h-2Hzgt8ZwvTUfLskoT6nIiCiN0NRgtLZetz5hlB07m2NsdjbOWKjVd8fvj6_Jx28CssGYCDkC-baPCKb_DOVFESddSScPFlrfWKfNq4NjAzsZplQoXdXCuOl2L9xyeEu4QfsBZVW7FANYDe9LTOX5p0-yP7oLd5rFhvLu4XmqAc9gwliGHWtZUfecIHIwjRnWJGwiUsbFD-kK"/>
+</div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="font-label font-semibold text-on-surface">The Midnight Soirée Hamper</p>
+<p class="text-xs text-outline italic">Limited Edition Floral Wrapping</p>
+<p class="font-price text-sm mt-2">$185.00</p>
+</div>
+</div>
+<!-- Product Item -->
+<div class="flex gap-4">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-dim">
+<img alt="Artisan Candle" class="w-full h-full object-cover" data-alt="A single artisan scented candle in a gold-tinted glass jar with a wax seal on a marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyvJzRuUo_I6UcJTbmrHrIIMs9Bxf5QIpq0Nu0F2Oxa5W1_aAMgT4KzVy8YhI5jJ1Sb0gUklLFH5K082hXX-fDkyCmQfSJOBJ4d1p0xJD6Y9TAMclmCHhE2tkAfIhlXfXrWGKwsbKhFtsUqL9FKbbZW_OjeTw7_sxsylk3eNoAhZVzY4d3SO4OXCyQSozWPue8PhifYmE4hSGn1i1tEkUUwwuUvtkrLERnqqC1Xt8ByoFMmM10DerD_PQkkzolL0mCElM1FX94piHP"/>
+</div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="font-label font-semibold text-on-surface">Ember &amp; Oak Scented Candle</p>
+<p class="text-xs text-outline italic">Signature Collection</p>
+<p class="font-price text-sm mt-2">$42.00</p>
+</div>
+</div>
+</div>
+<div class="space-y-3 pt-6 border-t border-outline-variant">
+<div class="flex justify-between text-sm">
+<span class="text-outline">Subtotal</span>
+<span class="font-price">$227.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-outline">Shipping</span>
+<span class="font-price text-primary">FREE</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-outline">Gift Wrapping</span>
+<span class="font-price">$0.00</span>
+</div>
+<div class="flex justify-between text-xl font-semibold pt-4">
+<span class="font-headline">Total</span>
+<span class="font-price text-primary">$227.00</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-label font-bold text-lg shimmer-hover transition-all shadow-lg shadow-primary/20">
+                        Complete Secure Purchase
+                    </button>
+<div class="flex flex-col items-center gap-4 pt-4">
+<div class="flex gap-4 opacity-40">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+<span class="material-symbols-outlined text-3xl">policy</span>
+<span class="material-symbols-outlined text-3xl">local_police</span>
+</div>
+<p class="text-[10px] text-outline text-center uppercase tracking-widest leading-relaxed">
+                            Encrypted 256-bit SSL Connection <br/>
+                            30-Day Happiness Guarantee
+                        </p>
+</div>
+</div>
+<!-- Trust Badge Floating -->
+<div class="mt-8 flex justify-center gap-6 items-center">
+<div class="flex items-center gap-2 text-[#795900]">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-label font-semibold">4.9/5 Elite Service</span>
+</div>
+<div class="h-4 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-2 text-stone-500">
+<span class="material-symbols-outlined text-sm">support_agent</span>
+<span class="text-xs font-label">24/7 Concierge</span>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="w-full px-12 py-16 flex flex-col items-center gap-8 bg-[#f9f2f2] dark:bg-stone-900 mt-20">
+<div class="text-lg font-serif text-[#9e2016] dark:text-red-400">The Modern Concierge</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 hover:text-[#795900] text-sm tracking-tight transition-all" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-[#795900] text-sm tracking-tight transition-all" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-[#795900] text-sm tracking-tight transition-all" href="#">Shipping &amp; Returns</a>
+<a class="text-stone-500 hover:text-[#795900] text-sm tracking-tight transition-all" href="#">Contact Us</a>
+</div>
+<p class="text-stone-500 text-sm font-sans tracking-tight opacity-80">© 2024 The Modern Concierge. Curating Moments of Elegance.</p>
+</footer>
+</body></html>
