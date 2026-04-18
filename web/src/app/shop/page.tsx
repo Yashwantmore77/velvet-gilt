@@ -36,7 +36,7 @@ export default async function ShopCatalog(props: ShopCatalogProps) {
   // Fetch from the Core API Layer
   console.log('ShopCatalog: Fetching products...', { skip, query, category, sortBy, order });
   const data = await fetchProducts({
-    skip,
+    page,
     limit: ITEMS_PER_PAGE,
     search: query,
     category: category,

@@ -22,8 +22,8 @@ export default async function Home() {
 
   try {
     const [curationsRes, bestsellersRes] = await Promise.all([
-      fetchProducts({ limit: 4, sortBy: 'rating', order: 'desc' }),
-      fetchProducts({ limit: 4, category: 'groceries', sortBy: 'rating', order: 'desc' })
+      fetchProducts({ limit: 4, sortBy: 'createdAt', order: 'desc' }),
+      fetchProducts({ limit: 4, category: 'hamper', sortBy: 'price', order: 'desc' })
     ]);
 
     artisanalProducts = adaptManyToVelvet(curationsRes?.products || []);
@@ -103,11 +103,11 @@ export default async function Home() {
             <h3 className="font-headline text-2xl mb-8 text-on-surface-variant italic font-bold">Shop by Category</h3>
             <div className="flex gap-4 overflow-x-auto no-scrollbar pb-4 -mx-2 px-2">
               <Link href="/shop" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">✨</span><span className="font-medium group-hover:text-primary">All Collections</span></Link>
-              <Link href="/shop?category=groceries" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🧀</span><span className="font-medium group-hover:text-primary">Gourmet Hampers</span></Link>
-              <Link href="/shop?category=beauty" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">💄</span><span className="font-medium group-hover:text-primary">Wellness & Beauty</span></Link>
-              <Link href="/shop?category=furniture" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🏺</span><span className="font-medium group-hover:text-primary">Home Accents</span></Link>
-              <Link href="/shop?category=fragrances" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🌫️</span><span className="font-medium group-hover:text-primary">Fine Fragrances</span></Link>
-              <Link href="/shop?q=corporate" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">💼</span><span className="font-medium group-hover:text-primary">Corporate Gifts</span></Link>
+              <Link href="/shop?category=hamper" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🎁</span><span className="font-medium group-hover:text-primary">Luxury Hampers</span></Link>
+              <Link href="/shop?category=item" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🕯️</span><span className="font-medium group-hover:text-primary">Artisanal Items</span></Link>
+              <Link href="/shop?category=build-item" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🎀</span><span className="font-medium group-hover:text-primary">Build Add-ons</span></Link>
+              <Link href="/shop?q=celebration" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🥂</span><span className="font-medium group-hover:text-primary">Celebrations</span></Link>
+              <Link href="/shop?q=wellness" className="whitespace-nowrap bg-white px-6 py-3 rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2 border border-outline-variant/20 hover:border-primary/30 group"><span className="text-xl">🧘</span><span className="font-medium group-hover:text-primary">Wellness</span></Link>
             </div>
           </div>
         </section>

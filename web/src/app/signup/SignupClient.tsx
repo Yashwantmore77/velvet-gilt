@@ -4,32 +4,43 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
+import { registerUser } from '@/lib/auth';
 
 export default function SignupClient() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [error, setError] = useState<string | null>(null);
+  const [isLoading, setIsLoading] = useState(false);
   const login = useAuthStore(state => state.login);
   const router = useRouter();
 
-  const handleSignup = (e: React.FormEvent) => {
+  const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!email || !name) return;
+    if (!email || !name || !password) return;
     
-    const firstName = name.split(' ')[0];
-    const lastName = name.split(' ')[1] || '';
+    setIsLoading(true);
+    setError(null);
 
-    // Simulate signup / set global state securely
-    login({
-      id: 0,
-      username: email.split('@')[0],
-      email: email,
-      firstName,
-      lastName,
-      image: 'https://dummyjson.com/icon/emilys/128',
-      displayName: `${firstName} ${lastName}`,
-    });
-    router.push('/shop');
+    const firstName = name.split(' ')[0];
+    const lastName = name.split(' ').slice(1).join(' ') || '';
+
+    try {
+      const { user, token } = await registerUser({
+        firstName,
+        lastName,
+        email,
+        username: email.split('@')[0], // Use email prefix as default username
+        password
+      });
+
+      login(user, token);
+      router.push('/shop');
+    } catch (err: any) {
+      setError(err.message || 'Membership request could not be processed.');
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -101,6 +112,13 @@ export default function SignupClient() {
             <div className="flex-grow border-t border-outline-variant/30"></div>
           </div>
           
+          {error && (
+            <div className="bg-primary/5 border border-primary/20 p-4 rounded-xl flex gap-3 items-center mb-6 animate-shake">
+              <span className="material-symbols-outlined text-primary text-xl">error</span>
+              <p className="text-primary text-xs font-medium italic">{error}</p>
+            </div>
+          )}
+          
           {/* Email Form */}
           <form className="space-y-6" onSubmit={handleSignup}>
             <div className="relative group">
@@ -112,6 +130,7 @@ export default function SignupClient() {
                 className="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:ring-0 focus:border-secondary transition-all py-2 px-0 text-on-surface placeholder:text-surface-dim" 
                 placeholder="Evelyn Gilt" 
                 type="text"
+                disabled={isLoading}
               />
             </div>
             
@@ -124,6 +143,7 @@ export default function SignupClient() {
                 className="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:ring-0 focus:border-secondary transition-all py-2 px-0 text-on-surface placeholder:text-surface-dim" 
                 placeholder="evelyn@example.com" 
                 type="email"
+                disabled={isLoading}
               />
             </div>
             
@@ -136,12 +156,22 @@ export default function SignupClient() {
                 className="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:ring-0 focus:border-secondary transition-all py-2 px-0 text-on-surface placeholder:text-surface-dim" 
                 placeholder="••••••••" 
                 type="password"
+                disabled={isLoading}
               />
             </div>
             
             <div className="pt-4">
-              <button className="w-full bg-primary text-on-primary py-4 px-6 rounded-lg font-medium text-lg shimmer-hover shadow-lg shadow-primary/10 transition-transform active:scale-95" type="submit">
-                Join the Family
+              <button 
+                disabled={isLoading}
+                className={`w-full bg-primary text-on-primary py-4 px-6 rounded-lg font-medium text-lg shimmer-hover shadow-lg shadow-primary/10 transition-all active:scale-95 flex items-center justify-center gap-2 ${isLoading ? 'opacity-70 cursor-not-allowed' : ''}`} 
+                type="submit"
+              >
+                {isLoading ? (
+                  <>
+                    <span className="material-symbols-outlined animate-spin">progress_activity</span>
+                    Processing...
+                  </>
+                ) : 'Join the Family'}
               </button>
             </div>
           </form>

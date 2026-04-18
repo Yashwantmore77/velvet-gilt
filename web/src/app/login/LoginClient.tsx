@@ -7,7 +7,7 @@ import { useAuthStore } from '../../store/useAuthStore';
 import { loginUser } from '@/lib/auth';
 
 export default function LoginClient() {
-  const [username, setUsername] = useState('');
+  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -17,15 +17,16 @@ export default function LoginClient() {
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!username || !password) return;
+    if (!email || !password) return;
     
     setIsLoading(true);
     setError(null);
     
     try {
-      const user = await loginUser(username, password);
-      login(user);
-      router.push('/shop'); // Redirect to shop after boutique entry
+      const { user, token } = await loginUser(email, password);
+      console.log('Login successful. Received user:', user);
+      login(user, token);
+      router.push('/shop'); 
     } catch (err: any) {
       setError(err.message || 'The Concierge could not verify these credentials.');
     } finally {
@@ -35,7 +36,7 @@ export default function LoginClient() {
 
   return (
     <main className="flex-grow flex flex-col md:flex-row h-screen overflow-hidden">
-      {/* Left Image Pane */}
+      {/* ... Left Pane remains same ... */}
       <aside className="hidden md:flex md:w-1/2 relative bg-surface-container-low p-12 flex-col justify-between overflow-hidden">
         <div className="hidden lg:block lg:w-1/2 relative overflow-hidden">
           <BoutiqueImage fill sizes="50vw" priority className="object-cover opacity-90 scale-105 hover:scale-100 transition-transform duration-[2000ms]" alt="luxury gift box with silk ribbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKKO5MTvQjlPmadldAjS8Tq1rC0PUA3gpZxuUcAbsDoZGPRS-qURV1FZaR2gagZDXk4wz_1pZhBkZQ8yfZYrXRnnSfEfFd9SVpiwJzXnbC9uI2Zb_UZrq8zT_4WoQrUd29oQhhv7KQhjaWLWRw4zLaodNNLnz9fMmFqKj7dUNAkII1Y473jPH22AkpvrtuLshIbn4mF1N6yVLzyY4ZOJOjNTRXnWaNR-x_cbD0ylNG2VWYp07WYVntwYKcPhIJC44Tj_pMoSzcioyE" />
@@ -80,14 +81,14 @@ export default function LoginClient() {
           
           <form className="space-y-6" onSubmit={handleLogin}>
             <div className="space-y-1 relative group">
-              <label className="text-[10px] uppercase tracking-[0.2em] text-outline group-focus-within:text-primary transition-colors pl-1">Concierge ID (Username)</label>
+              <label className="text-[10px] uppercase tracking-[0.2em] text-outline group-focus-within:text-primary transition-colors pl-1">Concierge Email</label>
               <input 
                 required
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 className="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-secondary focus:ring-0 px-1 py-2 text-on-surface placeholder:text-outline-variant/60 transition-all font-mono" 
-                placeholder="e.g. emilys" 
-                type="text"
+                placeholder="yashwant@velvetandgilt.com" 
+                type="email"
                 disabled={isLoading}
               />
             </div>
@@ -122,15 +123,6 @@ export default function LoginClient() {
             </button>
           </form>
 
-          {/* Concierge Hint for testing */}
-          <div className="bg-surface-container-low/50 border border-outline-variant/20 p-4 rounded-xl text-center">
-            <p className="text-[10px] text-outline uppercase tracking-widest mb-2 font-bold italic">Test Credentials</p>
-            <div className="flex justify-center gap-4 font-mono text-[11px] text-on-surface-variant italic">
-              <span>User: <span className="text-secondary font-bold select-all">emilys</span></span>
-              <span>Pass: <span className="text-secondary font-bold select-all">emilyspass</span></span>
-            </div>
-          </div>
-          
           <div className="pt-6 text-center">
             <p className="text-on-surface-variant text-sm">
               New to our house? 

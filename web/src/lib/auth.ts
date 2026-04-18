@@ -1,45 +1,53 @@
-import { RawUser, VelvetUser } from '@/data/user';
+import { VelvetUser } from '@/data/user';
 
-const API_URL = process.env.NEXT_PUBLIC_DUMMYJSON_API_URL || 'https://dummyjson.com';
-
-/**
- * Adapter: Convert RawUser to UI-Safe VelvetUser.
- * This function also would set HTTP-only cookies in a real backend environment.
- */
-const adaptUser = (raw: RawUser): VelvetUser => ({
-  id:          raw.id,
-  username:    raw.username,
-  email:       raw.email,
-  firstName:   raw.firstName,
-  lastName:    raw.lastName,
-  image:       raw.image,
-  displayName: `${raw.firstName} ${raw.lastName}`,
-});
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
 
 /**
- * Perform login using DummyJSON credentials.
+ * Perform login using our Node.js backend.
  */
-export async function loginUser(username: string, password: string): Promise<VelvetUser> {
+export async function loginUser(email: string, password: string): Promise<{ user: VelvetUser; token: string }> {
   const res = await fetch(`${API_URL}/auth/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      username,
+      email, // Our backend uses email for login
       password,
-      expiresInMins: 60, // Authenticated session lasts 1 hour
     }),
   });
 
+  const data = await res.json();
+
   if (!res.ok) {
-    const errorData = await res.json();
-    throw new Error(errorData.message || 'The Concierge could not verify these credentials.');
+    throw new Error(data.message || 'The Concierge could not verify these credentials.');
   }
 
-  const raw = await res.json();
-  
-  // NOTE: In a production environment, 'raw.token' should be set as an HTTP-only cookie.
-  // For DummyJSON, we will acknowledge the token but return only the adapted UI-Safe user.
-  return adaptUser(raw);
+  // data = { message, token, user }
+  return {
+    user: data.user,
+    token: data.token
+  };
+}
+
+/**
+ * Register a new user using our Node.js backend.
+ */
+export async function registerUser(userData: any): Promise<{ user: VelvetUser; token: string }> {
+  const res = await fetch(`${API_URL}/auth/register`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(userData),
+  });
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    throw new Error(data.message || 'Registration failed.');
+  }
+
+  return {
+    user: data.user,
+    token: data.token
+  };
 }
 
 /**
@@ -53,10 +61,11 @@ export async function getCurrentUser(token: string): Promise<VelvetUser> {
     },
   });
 
+  const data = await res.json();
+
   if (!res.ok) {
-    throw new Error('Your session has expired. Please log in again.');
+    throw new Error(data.message || 'Your session has expired. Please log in again.');
   }
 
-  const raw = await res.json();
-  return adaptUser(raw);
+  return data.user;
 }

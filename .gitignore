@@ -1,6 +1,10 @@
 # Dependencies
 node_modules/
 
+# Server
+server/dist/
+server/uploads/
+
 # Next.js
 .next/
 out/

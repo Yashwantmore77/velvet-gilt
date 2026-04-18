@@ -11,7 +11,7 @@ import { usePathname, useSearchParams } from 'next/navigation';
 export default function Header() {
   const items = useCartStore((state) => state.items);
   const { items: wishlistItems } = useWishlistStore();
-  const { isLoggedIn, user } = useAuthStore();
+  const { isLoggedIn, user, logout } = useAuthStore();
   const [mounted, setMounted] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -108,21 +108,30 @@ export default function Header() {
             )}
           </Link>
           {mounted && isLoggedIn && user ? (
-            <Link href="/account" className="flex items-center gap-3 group px-4 py-1.5 rounded-full bg-surface-container-low/50 border border-outline-variant/10 hover:border-secondary/20 transition-all">
-              <div className="text-right hidden lg:block">
-                <p className="text-[10px] text-outline uppercase tracking-widest font-bold">Private Client</p>
-                <p className="text-xs text-on-surface italic font-headline">Greetings, {user.firstName}</p>
-              </div>
-              <div className="relative w-8 h-8 rounded-full overflow-hidden border border-secondary/30 group-hover:scale-110 transition-transform">
-                <BoutiqueImage 
-                  fill 
-                  src={user.image} 
-                  alt={`${user.firstName}'s Artisanal Avatar`} 
-                  className="object-cover"
-                  sizes="32px"
-                />
-              </div>
-            </Link>
+            <div className="flex items-center gap-4">
+              <Link href="/account" className="flex items-center gap-3 group px-4 py-1.5 rounded-full bg-surface-container-low/50 border border-outline-variant/10 hover:border-secondary/20 transition-all">
+                <div className="text-right hidden lg:block">
+                  <p className="text-[10px] text-outline uppercase tracking-widest font-bold">Private Client</p>
+                  <p className="text-xs text-on-surface italic font-headline">Greetings, {user.firstName}</p>
+                </div>
+                <div className="relative w-8 h-8 rounded-full overflow-hidden border border-secondary/30 group-hover:scale-110 transition-transform">
+                  <BoutiqueImage 
+                    fill 
+                    src={user.image || `https://ui-avatars.com/api/?background=9e2016&color=fff&name=${user.firstName}+${user.lastName}`} 
+                    alt={`${user.firstName}'s Artisanal Avatar`} 
+                    className="object-cover"
+                    sizes="32px"
+                  />
+                </div>
+              </Link>
+              <button 
+                onClick={() => useAuthStore.getState().logout()}
+                className="text-[#9e2016] hover:opacity-70 transition-opacity flex items-center gap-1 font-headline italic"
+                aria-label="Sign out"
+              >
+                <span className="material-symbols-outlined text-xl">logout</span>
+              </button>
+            </div>
           ) : (
             <Link href="/login" aria-label="Your account" className="hidden sm:block hover:scale-105 transition-transform duration-300 relative">
               <span className="material-symbols-outlined relative top-[2px]">person</span>

@@ -53,28 +53,40 @@ export const EDITORIAL_IMAGES = [
  * Transforms a generic API product into a Velvet & Gilt artisanal record.
  * SINGLE SOURCE OF TRUTH for branding rules.
  */
-export function adaptToVelvet(raw: DummyProduct): Product {
+export function adaptToVelvet(raw: any): Product {
+  // 1. Check if it's already a native Velvet Product from our new backend
+  if (raw.imageUrl && !raw.thumbnail) {
+    // Ensure 'id' exists (mapping from slug or _id if necessary)
+    return {
+      ...raw,
+      id: raw.id || raw.slug || raw._id?.toString()
+    } as Product;
+  }
+
+  // 2. Otherwise, treat as DummyProduct and adapt
+  const dummy = raw as DummyProduct;
+  
   // Determine premium category
-  const mappedCategory = CATEGORY_MAP[raw.category] || 'item';
+  const mappedCategory = CATEGORY_MAP[dummy.category] || 'item';
   
   // Determine if it gets a badge (e.g. if high rating or high discount)
   let badge: string | undefined;
-  if (raw.rating && raw.rating >= 4.8) {
+  if (dummy.rating && dummy.rating >= 4.8) {
     badge = 'Concierge Choice';
-  } else if (raw.discountPercentage && raw.discountPercentage > 15) {
+  } else if (dummy.discountPercentage && dummy.discountPercentage > 15) {
     badge = 'Limited Allocation';
   }
 
   // Enrich description for the luxury brand feel
-  const longDescription = `An exquisite selection curated for our most discerning clientele. ${raw.description} Expected to exceed standards, featuring the signature hallmark of ${raw.brand || 'our private artisans'}. Hand-selected and inspected before discrete delivery.`;
+  const longDescription = `An exquisite selection curated for our most discerning clientele. ${dummy.description} Expected to exceed standards, featuring the signature hallmark of ${dummy.brand || 'our private artisans'}. Hand-selected and inspected before discrete delivery.`;
 
   // Determine luxury tags
-  const tags = (raw.tags || []).map((tag: string) => tag.toUpperCase());
+  const tags = (dummy.tags || []).map((tag: string) => tag.toUpperCase());
   if (mappedCategory === 'hamper') tags.push('CURATED COLLECTION');
-  if (raw.price > 100) tags.push('PREMIUM');
+  if (dummy.price > 100) tags.push('PREMIUM');
 
   // Map reviews
-  const reviews = raw.reviews?.map((r: DummyProductReview) => ({
+  const reviews = dummy.reviews?.map((r: DummyProductReview) => ({
     author: r.reviewerName,
     rating: r.rating,
     comment: r.comment,
@@ -87,7 +99,7 @@ export function adaptToVelvet(raw: DummyProduct): Product {
     contents = [...LUXURY_CONTENTS_POOL];
     
     // Add 1-2 items derived from tags for variety
-    const secondaryTags = raw.tags.slice(0, 2);
+    const secondaryTags = dummy.tags.slice(0, 2);
     secondaryTags.forEach((tag: string) => {
       contents?.push({
         name: `The ${tag.charAt(0).toUpperCase() + tag.slice(1)} Component`,
@@ -98,20 +110,20 @@ export function adaptToVelvet(raw: DummyProduct): Product {
 
     // Final main selection
     contents.push({ 
-      name: raw.title, 
+      name: dummy.title, 
       description: 'The definitive centerpiece of this artisanal selection.', 
       icon: 'star' 
     });
   }
 
   return {
-    id: raw.id.toString(), // Convert number ID to string
-    title: raw.title,
-    description: raw.description,
+    id: dummy.id.toString(), // Convert number ID to string
+    title: dummy.title,
+    description: dummy.description,
     longDescription,
-    price: raw.price,
-    imageUrl: raw.thumbnail,
-    gallery: raw.images && raw.images.length > 0 ? raw.images : [raw.thumbnail],
+    price: dummy.price,
+    imageUrl: dummy.thumbnail,
+    gallery: dummy.images && dummy.images.length > 0 ? dummy.images : [dummy.thumbnail],
     tags,
     badge,
     category: mappedCategory,
@@ -123,7 +135,7 @@ export function adaptToVelvet(raw: DummyProduct): Product {
 /**
  * Convenience function to adapt a list of raw products.
  */
-export function adaptManyToVelvet(rawItems: DummyProduct[]): Product[] {
+export function adaptManyToVelvet(rawItems: any[]): Product[] {
   return rawItems.map(adaptToVelvet);
 }
 
